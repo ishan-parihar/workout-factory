@@ -1,0 +1,6 @@
+edge-tts
+nest_asyncio
+pydub
+rich
+pygame
+questionary
