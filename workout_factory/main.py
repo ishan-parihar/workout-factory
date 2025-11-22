@@ -10,13 +10,14 @@ import sys
 from datetime import datetime
 from rich.live import Live
 from rich.console import Console
-from workout_factory.core.database import Database
-from workout_factory.core.engine import WorkoutEngine
-from workout_factory.modules.bio_state import BioSensor
-from workout_factory.modules.neuro import CNSPrimer
-from workout_factory.ui.hardware import Hardware
-from workout_factory.ui.tui import Dashboard, InputHandler
-from workout_factory.ui.voice import VoiceEngine
+from core.database import Database
+from core.engine import WorkoutEngine
+from modules.bio_state import BioSensor
+from modules.neuro import CNSPrimer
+from ui.hardware import Hardware
+from ui.tui import Dashboard, InputHandler
+from ui.voice import VoiceEngine
+from modules.context import ContextManager
 
 def run_system():
     # 1. Initialize System
@@ -30,6 +31,7 @@ def run_system():
         neuro = CNSPrimer()
         voice = VoiceEngine()
         dashboard = Dashboard()
+        context_manager = ContextManager()
         
         # Connect Voice to Dashboard
         voice.set_caption_callback(dashboard.set_caption)
@@ -38,16 +40,29 @@ def run_system():
     # 2. Input Phase (Questionary)
     input_handler.clear()
     input_handler.header("SYSTEM CALIBRATION")
+    
+    # Context Selection
+    context = context_manager.get_context_from_user()
+    
     bio_data = bio_sensor.collect_data()
     readiness = bio_sensor.calculate_readiness(bio_data)
     
     # 3. Generate Plan
-    plan = engine.generate_routine(bio_data, readiness)
+    plan = engine.generate_routine(bio_data, readiness, context)
     
     # Safety Warning
     if plan.get('safety_warning'):
         print(f"\n[WARNING] {plan['safety_warning']}")
         time.sleep(2)
+
+    # Bio-Diagnostics Display
+    diagnostics = plan.get('diagnostics', [])
+    if diagnostics:
+        print("\n[BIO-DIAGNOSTICS PROTOCOLS]")
+        for protocol in diagnostics:
+            print(f"  > {protocol}")
+        print("\nPress Enter to acknowledge and begin workout...")
+        input()
 
     # 4. Execution Phase (Rich Live Dashboard)
     cfg = plan['config']

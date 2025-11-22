@@ -2,6 +2,7 @@ from workout_factory.modules.anatomy import Anatomy
 from workout_factory.modules.nutrition import Nutritionist
 from workout_factory.core.config import DEFAULT_ROUNDS, DEFAULT_WORK_TIME, DEFAULT_REST_TIME
 from workout_factory.core.calibration import CalibrationEngine
+from workout_factory.modules.bio_diagnostics import BioDiagnostician
 
 class WorkoutEngine:
     def __init__(self, db):
@@ -9,12 +10,14 @@ class WorkoutEngine:
         self.nutritionist = Nutritionist()
         self.db = db
         self.calibrator = CalibrationEngine()
+        self.diagnostician = BioDiagnostician()
 
-    def generate_routine(self, bio_data, readiness):
+    def generate_routine(self, bio_data, readiness, context):
         # 1. Determine Split (PPL Rotation)
         history = self.db.get_history()
         
         # Rotation: PUSH -> PULL_NO_BAR -> LEGS -> CORE_AND_CARDIO
+        # Note: PULL_NO_BAR is just a label, we map it to PULL in anatomy
         rotation = ["PUSH", "PULL_NO_BAR", "LEGS", "CORE_AND_CARDIO"]
         
         # Temporal Safety Check
@@ -92,31 +95,48 @@ class WorkoutEngine:
         last_specific = next((entry for entry in reversed(history) if entry['focus'] == focus), None)
         calibration_mode = self.calibrator.calculate_progression(last_specific)
         
-        # Only apply progressive overload if we are already in a high readiness state
-        if intensity == "Progressive Overload":
-             config = self.calibrator.adjust_config(config, calibration_mode)
-        else:
-             calibration_mode = "Readiness Limited"
-
-        # 4. Select Exercises
-        exercises = self.anatomy.get_exercises(focus, intensity)
+        # Real Calibration Logic: Adjust Volume based on RPE
+        if last_specific and intensity != "Recovery":
+            last_rpe = last_specific.get('rpe', 7)
+            
+            if last_rpe < 6:
+                # Too easy, increase volume
+                calibration_mode = "Volume Increase (RPE < 6)"
+                config['rounds'] += 1
+                config['work'] += 5
+            elif last_rpe > 9:
+                # Too hard, deload
+                calibration_mode = "Deload (RPE > 9)"
+                config['rounds'] = max(2, config['rounds'] - 1)
         
-        # 5. Select Warmup & Cooldown
-        warmup = self.anatomy.library["WARMUP"]["RAMP"]
-        cooldown = self.anatomy.library["COOLDOWN"]["PNS"]
+        # Only apply progressive overload if we are already in a high readiness state
+        if intensity == "Progressive Overload" and "Volume Increase" not in calibration_mode:
+             config = self.calibrator.adjust_config(config, calibration_mode)
+
+        # 4. Select Exercises (Context Aware)
+        exercises = self.anatomy.get_exercises(focus, context, intensity)
+        
+        # 5. Select Warmup & Cooldown (Targeted)
+        warmup = self.anatomy.get_warmup(focus, context)
+        cooldown = self.anatomy.get_cooldown(focus)
 
         # 6. Nutrition
         tips = self.nutritionist.get_advice(intensity)
+        
+        # 7. Bio-Diagnostics
+        diagnostics = self.diagnostician.analyze(bio_data)
 
         return {
             "focus": focus,
+            "context": context.value,
             "intensity": intensity,
             "config": config,
             "exercises": exercises,
             "warmup": warmup,
             "cooldown": cooldown,
             "tips": tips,
-            "note": f"Mode: {intensity} | Calibration: {calibration_mode}",
+            "diagnostics": diagnostics,
+            "note": f"Mode: {intensity} | Calibration: {calibration_mode} | Context: {context.value}",
             "calibration": calibration_mode,
             "safety_warning": safety_adjustment['warning'] if not is_safe and safety_adjustment else None
         }
