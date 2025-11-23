@@ -1,0 +1,153 @@
+[
+    {
+        "name": "Spartan Lentil Stew",
+        "type": "DINNER",
+        "weather_tag": "COLD",
+        "ingredients": [
+            {
+                "item": "Lentils (Boiled)",
+                "g": 150
+            },
+            {
+                "item": "Sweet Potato (Baked)",
+                "g": 100
+            },
+            {
+                "item": "Broth",
+                "ml": 200
+            }
+        ],
+        "macros": {
+            "p": 15,
+            "c": 45,
+            "f": 2
+        },
+        "instructions": [
+            "Heat broth in a pot.",
+            "Add pre-boiled lentils and baked sweet potato chunks.",
+            "Simmer for 10 minutes until hot.",
+            "Season with salt, pepper, and cumin."
+        ]
+    },
+    {
+        "name": "Power Oats",
+        "type": "BREAKFAST",
+        "weather_tag": "COLD",
+        "ingredients": [
+            {
+                "item": "Oats",
+                "g": 50
+            },
+            {
+                "item": "Milk",
+                "ml": 200
+            },
+            {
+                "item": "Banana",
+                "g": 100
+            }
+        ],
+        "macros": {
+            "p": 10,
+            "c": 60,
+            "f": 5
+        },
+        "instructions": [
+            "Combine oats and milk in a saucepan.",
+            "Cook over medium heat for 5 minutes.",
+            "Top with sliced banana."
+        ]
+    },
+    {
+        "name": "Post-Workout Stir-fry",
+        "type": "DINNER",
+        "weather_tag": "ALL",
+        "ingredients": [
+            {
+                "item": "Chicken Breast (Grilled)",
+                "g": 150
+            },
+            {
+                "item": "Rice (White, Cooked)",
+                "g": 200
+            },
+            {
+                "item": "Broccoli",
+                "g": 100
+            }
+        ],
+        "macros": {
+            "p": 40,
+            "c": 60,
+            "f": 5
+        },
+        "instructions": [
+            "Heat a wok or pan.",
+            "Toss in pre-cooked chicken and rice.",
+            "Add broccoli and stir-fry for 3-4 minutes.",
+            "Add soy sauce and serve."
+        ]
+    },
+    {
+        "name": "Garden Omelet",
+        "type": "BREAKFAST",
+        "weather_tag": "ALL",
+        "ingredients": [
+            {
+                "item": "Eggs",
+                "count": 3
+            },
+            {
+                "item": "Spinach",
+                "g": 50
+            },
+            {
+                "item": "Tomato",
+                "g": 50
+            }
+        ],
+        "macros": {
+            "p": 18,
+            "c": 5,
+            "f": 15
+        },
+        "instructions": [
+            "Whisk eggs in a bowl.",
+            "Sauté spinach and tomato in a pan.",
+            "Pour eggs over vegetables and cook until set."
+        ]
+    },
+    {
+        "name": "Hydration Salad",
+        "type": "LUNCH",
+        "weather_tag": "HOT",
+        "ingredients": [
+            {
+                "item": "Cucumber",
+                "g": 100
+            },
+            {
+                "item": "Chickpeas (Boiled)",
+                "g": 100
+            },
+            {
+                "item": "Feta Cheese",
+                "g": 30
+            },
+            {
+                "item": "Olive Oil",
+                "ml": 10
+            }
+        ],
+        "macros": {
+            "p": 12,
+            "c": 25,
+            "f": 15
+        },
+        "instructions": [
+            "Chop cucumber into cubes.",
+            "Mix with chickpeas and crumbled feta.",
+            "Drizzle with olive oil and toss."
+        ]
+    }
+]

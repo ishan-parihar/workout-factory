@@ -1,0 +1,109 @@
+[
+    {
+        "name": "Chickpeas (Boiled)",
+        "calories": 164,
+        "protein": 9,
+        "carbs": 27,
+        "fats": 2.6,
+        "tags": [
+            "VEGAN",
+            "LEGUME",
+            "HIGH_FIBER"
+        ],
+        "season": [
+            "WINTER",
+            "ALL"
+        ]
+    },
+    {
+        "name": "Sweet Potato (Baked)",
+        "calories": 90,
+        "protein": 2,
+        "carbs": 21,
+        "fats": 0.1,
+        "tags": [
+            "VEGAN",
+            "ROOT_VEG",
+            "HIGH_FIBER"
+        ],
+        "season": [
+            "WINTER",
+            "AUTUMN"
+        ]
+    },
+    {
+        "name": "Chicken Breast (Grilled)",
+        "calories": 165,
+        "protein": 31,
+        "carbs": 0,
+        "fats": 3.6,
+        "tags": [
+            "LEAN_PROTEIN",
+            "POULTRY"
+        ],
+        "season": [
+            "ALL"
+        ]
+    },
+    {
+        "name": "Salmon (Baked)",
+        "calories": 208,
+        "protein": 20,
+        "carbs": 0,
+        "fats": 13,
+        "tags": [
+            "FATTY_FISH",
+            "OMEGA_3"
+        ],
+        "season": [
+            "ALL"
+        ]
+    },
+    {
+        "name": "Cucumber",
+        "calories": 15,
+        "protein": 0.7,
+        "carbs": 3.6,
+        "fats": 0.1,
+        "tags": [
+            "VEGAN",
+            "HYDRATION",
+            "LOW_CAL"
+        ],
+        "season": [
+            "SUMMER",
+            "SPRING"
+        ]
+    },
+    {
+        "name": "Lentils (Boiled)",
+        "calories": 116,
+        "protein": 9,
+        "carbs": 20,
+        "fats": 0.4,
+        "tags": [
+            "VEGAN",
+            "LEGUME",
+            "HIGH_FIBER"
+        ],
+        "season": [
+            "WINTER",
+            "ALL"
+        ]
+    },
+    {
+        "name": "Rice (White, Cooked)",
+        "calories": 130,
+        "protein": 2.7,
+        "carbs": 28,
+        "fats": 0.3,
+        "tags": [
+            "VEGAN",
+            "GRAIN",
+            "HIGH_GI"
+        ],
+        "season": [
+            "ALL"
+        ]
+    }
+]

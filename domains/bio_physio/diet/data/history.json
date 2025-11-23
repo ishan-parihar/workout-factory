@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2025-11-22T06:46:16.276206",
+    "weather": "COLD",
+    "activity": "POST_HIIT",
+    "plan": {
+      "Breakfast": {
+        "dish": "Rice (White, Cooked)",
+        "calories": 130,
+        "macros": {
+          "p": 2.7,
+          "c": 28,
+          "f": 0.3
+        },
+        "source": "Inventory",
+        "reason": "Score: 9"
+      },
+      "Lunch": {
+        "dish": "Chickpeas (Boiled)",
+        "calories": 164,
+        "macros": {
+          "p": 9,
+          "c": 27,
+          "f": 2.6
+        },
+        "source": "Inventory",
+        "reason": "Score: 8"
+      },
+      "Dinner": {
+        "dish": "Chicken Breast (Grilled)",
+        "calories": 165,
+        "macros": {
+          "p": 31,
+          "c": 0,
+          "f": 3.6
+        },
+        "source": "Shopping List",
+        "reason": "Score: 4"
+      }
+    }
+  }
+]

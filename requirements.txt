@@ -4,3 +4,7 @@ pydub
 rich
 pygame
 questionary
+python-dotenv
+schedule
+requests
+python-telegram-bot
