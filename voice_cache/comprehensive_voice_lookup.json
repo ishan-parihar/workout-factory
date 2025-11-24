@@ -1,0 +1,1426 @@
+{
+  "voice": "am_adam",
+  "cache_version": "2.0-comprehensive",
+  "description": "Comprehensive trainer voice cache for complete workout experience",
+  "total_messages": 282,
+  "categories": {
+    "main_exercises": 210,
+    "warmup_exercises": 12,
+    "cooldown_exercises": 8,
+    "generic_coaching": 33
+  },
+  "files": {
+    "perform_explosive_push_ups": {
+      "path": "comprehensive/perform_explosive_push_ups.wav",
+      "message": "Perform Explosive Push-Ups."
+    },
+    "ready_explosive_push_ups": {
+      "path": "comprehensive/ready_explosive_push_ups.wav",
+      "message": "Get ready for Explosive Push-Ups."
+    },
+    "transition_explosive_push_ups": {
+      "path": "comprehensive/transition_explosive_push_ups.wav",
+      "message": "Transition to Explosive Push-Ups."
+    },
+    "explain_explosive_push_ups": {
+      "path": "comprehensive/explain_explosive_push_ups.wav",
+      "message": "Explosive Push-Ups: Targets Fast-Twitch Type II fibers. Mimics punching power."
+    },
+    "coach_explosive_push_ups": {
+      "path": "comprehensive/coach_explosive_push_ups.wav",
+      "message": "Explosive Push-Ups. Execute with perfect form and control."
+    },
+    "perform_pike_push_ups": {
+      "path": "comprehensive/perform_pike_push_ups.wav",
+      "message": "Perform Pike Push-Ups."
+    },
+    "ready_pike_push_ups": {
+      "path": "comprehensive/ready_pike_push_ups.wav",
+      "message": "Get ready for Pike Push-Ups."
+    },
+    "transition_pike_push_ups": {
+      "path": "comprehensive/transition_pike_push_ups.wav",
+      "message": "Transition to Pike Push-Ups."
+    },
+    "explain_pike_push_ups": {
+      "path": "comprehensive/explain_pike_push_ups.wav",
+      "message": "Pike Push-Ups: Vertical pressing chain. Essential for Handstand progression."
+    },
+    "coach_pike_push_ups": {
+      "path": "comprehensive/coach_pike_push_ups.wav",
+      "message": "Pike Push-Ups. Execute with perfect form and control."
+    },
+    "perform_handstand_pushup_wall_assist": {
+      "path": "comprehensive/perform_handstand_pushup_wall_assist.wav",
+      "message": "Perform Handstand Pushup (Wall Assist)."
+    },
+    "ready_handstand_pushup_wall_assist": {
+      "path": "comprehensive/ready_handstand_pushup_wall_assist.wav",
+      "message": "Get ready for Handstand Pushup (Wall Assist)."
+    },
+    "transition_handstand_pushup_wall_assist": {
+      "path": "comprehensive/transition_handstand_pushup_wall_assist.wav",
+      "message": "Transition to Handstand Pushup (Wall Assist)."
+    },
+    "explain_handstand_pushup_wall_assist": {
+      "path": "comprehensive/explain_handstand_pushup_wall_assist.wav",
+      "message": "Handstand Pushup (Wall Assist): Elite vertical pressing strength."
+    },
+    "coach_handstand_pushup_wall_assist": {
+      "path": "comprehensive/coach_handstand_pushup_wall_assist.wav",
+      "message": "Handstand Pushup (Wall Assist). Execute with perfect form and control."
+    },
+    "perform_archer_push_ups": {
+      "path": "comprehensive/perform_archer_push_ups.wav",
+      "message": "Perform Archer Push-Ups."
+    },
+    "ready_archer_push_ups": {
+      "path": "comprehensive/ready_archer_push_ups.wav",
+      "message": "Get ready for Archer Push-Ups."
+    },
+    "transition_archer_push_ups": {
+      "path": "comprehensive/transition_archer_push_ups.wav",
+      "message": "Transition to Archer Push-Ups."
+    },
+    "explain_archer_push_ups": {
+      "path": "comprehensive/explain_archer_push_ups.wav",
+      "message": "Archer Push-Ups: Unilateral load. High mechanical tension."
+    },
+    "coach_archer_push_ups": {
+      "path": "comprehensive/coach_archer_push_ups.wav",
+      "message": "Archer Push-Ups. Execute with perfect form and control."
+    },
+    "perform_pseudo_planche_push_ups": {
+      "path": "comprehensive/perform_pseudo_planche_push_ups.wav",
+      "message": "Perform Pseudo Planche Push-Ups."
+    },
+    "ready_pseudo_planche_push_ups": {
+      "path": "comprehensive/ready_pseudo_planche_push_ups.wav",
+      "message": "Get ready for Pseudo Planche Push-Ups."
+    },
+    "transition_pseudo_planche_push_ups": {
+      "path": "comprehensive/transition_pseudo_planche_push_ups.wav",
+      "message": "Transition to Pseudo Planche Push-Ups."
+    },
+    "explain_pseudo_planche_push_ups": {
+      "path": "comprehensive/explain_pseudo_planche_push_ups.wav",
+      "message": "Pseudo Planche Push-Ups: Anterior deltoid dominance and straight arm strength."
+    },
+    "coach_pseudo_planche_push_ups": {
+      "path": "comprehensive/coach_pseudo_planche_push_ups.wav",
+      "message": "Pseudo Planche Push-Ups. Execute with perfect form and control."
+    },
+    "perform_ring_dips": {
+      "path": "comprehensive/perform_ring_dips.wav",
+      "message": "Perform Ring Dips."
+    },
+    "ready_ring_dips": {
+      "path": "comprehensive/ready_ring_dips.wav",
+      "message": "Get ready for Ring Dips."
+    },
+    "transition_ring_dips": {
+      "path": "comprehensive/transition_ring_dips.wav",
+      "message": "Transition to Ring Dips."
+    },
+    "explain_ring_dips": {
+      "path": "comprehensive/explain_ring_dips.wav",
+      "message": "Ring Dips: Stabilization demand + pressing strength."
+    },
+    "coach_ring_dips": {
+      "path": "comprehensive/coach_ring_dips.wav",
+      "message": "Ring Dips. Execute with perfect form and control."
+    },
+    "perform_dips_bar": {
+      "path": "comprehensive/perform_dips_bar.wav",
+      "message": "Perform Dips (Bar)."
+    },
+    "ready_dips_bar": {
+      "path": "comprehensive/ready_dips_bar.wav",
+      "message": "Get ready for Dips (Bar)."
+    },
+    "transition_dips_bar": {
+      "path": "comprehensive/transition_dips_bar.wav",
+      "message": "Transition to Dips (Bar)."
+    },
+    "explain_dips_bar": {
+      "path": "comprehensive/explain_dips_bar.wav",
+      "message": "Dips (Bar): The squat of the upper body."
+    },
+    "coach_dips_bar": {
+      "path": "comprehensive/coach_dips_bar.wav",
+      "message": "Dips (Bar). Execute with perfect form and control."
+    },
+    "perform_barbell_bench_press": {
+      "path": "comprehensive/perform_barbell_bench_press.wav",
+      "message": "Perform Barbell Bench Press."
+    },
+    "ready_barbell_bench_press": {
+      "path": "comprehensive/ready_barbell_bench_press.wav",
+      "message": "Get ready for Barbell Bench Press."
+    },
+    "transition_barbell_bench_press": {
+      "path": "comprehensive/transition_barbell_bench_press.wav",
+      "message": "Transition to Barbell Bench Press."
+    },
+    "explain_barbell_bench_press": {
+      "path": "comprehensive/explain_barbell_bench_press.wav",
+      "message": "Barbell Bench Press: Maximal force production."
+    },
+    "coach_barbell_bench_press": {
+      "path": "comprehensive/coach_barbell_bench_press.wav",
+      "message": "Barbell Bench Press. Execute with perfect form and control."
+    },
+    "perform_incline_dumbbell_press": {
+      "path": "comprehensive/perform_incline_dumbbell_press.wav",
+      "message": "Perform Incline Dumbbell Press."
+    },
+    "ready_incline_dumbbell_press": {
+      "path": "comprehensive/ready_incline_dumbbell_press.wav",
+      "message": "Get ready for Incline Dumbbell Press."
+    },
+    "transition_incline_dumbbell_press": {
+      "path": "comprehensive/transition_incline_dumbbell_press.wav",
+      "message": "Transition to Incline Dumbbell Press."
+    },
+    "explain_incline_dumbbell_press": {
+      "path": "comprehensive/explain_incline_dumbbell_press.wav",
+      "message": "Incline Dumbbell Press: Upper chest development."
+    },
+    "coach_incline_dumbbell_press": {
+      "path": "comprehensive/coach_incline_dumbbell_press.wav",
+      "message": "Incline Dumbbell Press. Execute with perfect form and control."
+    },
+    "perform_overhead_press_barbell": {
+      "path": "comprehensive/perform_overhead_press_barbell.wav",
+      "message": "Perform Overhead Press (Barbell)."
+    },
+    "ready_overhead_press_barbell": {
+      "path": "comprehensive/ready_overhead_press_barbell.wav",
+      "message": "Get ready for Overhead Press (Barbell)."
+    },
+    "transition_overhead_press_barbell": {
+      "path": "comprehensive/transition_overhead_press_barbell.wav",
+      "message": "Transition to Overhead Press (Barbell)."
+    },
+    "explain_overhead_press_barbell": {
+      "path": "comprehensive/explain_overhead_press_barbell.wav",
+      "message": "Overhead Press (Barbell): Fundamental strength builder."
+    },
+    "coach_overhead_press_barbell": {
+      "path": "comprehensive/coach_overhead_press_barbell.wav",
+      "message": "Overhead Press (Barbell). Execute with perfect form and control."
+    },
+    "perform_cable_flys": {
+      "path": "comprehensive/perform_cable_flys.wav",
+      "message": "Perform Cable Flys."
+    },
+    "ready_cable_flys": {
+      "path": "comprehensive/ready_cable_flys.wav",
+      "message": "Get ready for Cable Flys."
+    },
+    "transition_cable_flys": {
+      "path": "comprehensive/transition_cable_flys.wav",
+      "message": "Transition to Cable Flys."
+    },
+    "explain_cable_flys": {
+      "path": "comprehensive/explain_cable_flys.wav",
+      "message": "Cable Flys: Constant tension on pectorals."
+    },
+    "coach_cable_flys": {
+      "path": "comprehensive/coach_cable_flys.wav",
+      "message": "Cable Flys. Execute with perfect form and control."
+    },
+    "perform_lateral_raises_cable_db": {
+      "path": "comprehensive/perform_lateral_raises_cable_db.wav",
+      "message": "Perform Lateral Raises (Cable/DB)."
+    },
+    "ready_lateral_raises_cable_db": {
+      "path": "comprehensive/ready_lateral_raises_cable_db.wav",
+      "message": "Get ready for Lateral Raises (Cable/DB)."
+    },
+    "transition_lateral_raises_cable_db": {
+      "path": "comprehensive/transition_lateral_raises_cable_db.wav",
+      "message": "Transition to Lateral Raises (Cable/DB)."
+    },
+    "explain_lateral_raises_cable_db": {
+      "path": "comprehensive/explain_lateral_raises_cable_db.wav",
+      "message": "Lateral Raises (Cable/DB): Side delt isolation for width."
+    },
+    "coach_lateral_raises_cable_db": {
+      "path": "comprehensive/coach_lateral_raises_cable_db.wav",
+      "message": "Lateral Raises (Cable/DB). Execute with perfect form and control."
+    },
+    "perform_tricep_bows_tiger_bends": {
+      "path": "comprehensive/perform_tricep_bows_tiger_bends.wav",
+      "message": "Perform Tricep Bows (Tiger Bends)."
+    },
+    "ready_tricep_bows_tiger_bends": {
+      "path": "comprehensive/ready_tricep_bows_tiger_bends.wav",
+      "message": "Get ready for Tricep Bows (Tiger Bends)."
+    },
+    "transition_tricep_bows_tiger_bends": {
+      "path": "comprehensive/transition_tricep_bows_tiger_bends.wav",
+      "message": "Transition to Tricep Bows (Tiger Bends)."
+    },
+    "explain_tricep_bows_tiger_bends": {
+      "path": "comprehensive/explain_tricep_bows_tiger_bends.wav",
+      "message": "Tricep Bows (Tiger Bends): Isolates the long head of the tricep."
+    },
+    "coach_tricep_bows_tiger_bends": {
+      "path": "comprehensive/coach_tricep_bows_tiger_bends.wav",
+      "message": "Tricep Bows (Tiger Bends). Execute with perfect form and control."
+    },
+    "perform_skullcrushers": {
+      "path": "comprehensive/perform_skullcrushers.wav",
+      "message": "Perform Skullcrushers."
+    },
+    "ready_skullcrushers": {
+      "path": "comprehensive/ready_skullcrushers.wav",
+      "message": "Get ready for Skullcrushers."
+    },
+    "transition_skullcrushers": {
+      "path": "comprehensive/transition_skullcrushers.wav",
+      "message": "Transition to Skullcrushers."
+    },
+    "explain_skullcrushers": {
+      "path": "comprehensive/explain_skullcrushers.wav",
+      "message": "Skullcrushers: Tricep mass builder."
+    },
+    "coach_skullcrushers": {
+      "path": "comprehensive/coach_skullcrushers.wav",
+      "message": "Skullcrushers. Execute with perfect form and control."
+    },
+    "perform_pull_ups": {
+      "path": "comprehensive/perform_pull_ups.wav",
+      "message": "Perform Pull-Ups."
+    },
+    "ready_pull_ups": {
+      "path": "comprehensive/ready_pull_ups.wav",
+      "message": "Get ready for Pull-Ups."
+    },
+    "transition_pull_ups": {
+      "path": "comprehensive/transition_pull_ups.wav",
+      "message": "Transition to Pull-Ups."
+    },
+    "explain_pull_ups": {
+      "path": "comprehensive/explain_pull_ups.wav",
+      "message": "Pull-Ups: King of back exercises."
+    },
+    "coach_pull_ups": {
+      "path": "comprehensive/coach_pull_ups.wav",
+      "message": "Pull-Ups. Execute with perfect form and control."
+    },
+    "perform_muscle_up": {
+      "path": "comprehensive/perform_muscle_up.wav",
+      "message": "Perform Muscle-Up."
+    },
+    "ready_muscle_up": {
+      "path": "comprehensive/ready_muscle_up.wav",
+      "message": "Get ready for Muscle-Up."
+    },
+    "transition_muscle_up": {
+      "path": "comprehensive/transition_muscle_up.wav",
+      "message": "Transition to Muscle-Up."
+    },
+    "explain_muscle_up": {
+      "path": "comprehensive/explain_muscle_up.wav",
+      "message": "Muscle-Up: Explosive pulling power + transition mechanics."
+    },
+    "coach_muscle_up": {
+      "path": "comprehensive/coach_muscle_up.wav",
+      "message": "Muscle-Up. Execute with perfect form and control."
+    },
+    "perform_front_lever_tucks": {
+      "path": "comprehensive/perform_front_lever_tucks.wav",
+      "message": "Perform Front Lever Tucks."
+    },
+    "ready_front_lever_tucks": {
+      "path": "comprehensive/ready_front_lever_tucks.wav",
+      "message": "Get ready for Front Lever Tucks."
+    },
+    "transition_front_lever_tucks": {
+      "path": "comprehensive/transition_front_lever_tucks.wav",
+      "message": "Transition to Front Lever Tucks."
+    },
+    "explain_front_lever_tucks": {
+      "path": "comprehensive/explain_front_lever_tucks.wav",
+      "message": "Front Lever Tucks: Straight arm scapular strength."
+    },
+    "coach_front_lever_tucks": {
+      "path": "comprehensive/coach_front_lever_tucks.wav",
+      "message": "Front Lever Tucks. Execute with perfect form and control."
+    },
+    "perform_australian_pull_ups_inverted_rows": {
+      "path": "comprehensive/perform_australian_pull_ups_inverted_rows.wav",
+      "message": "Perform Australian Pull-Ups (Inverted Rows)."
+    },
+    "ready_australian_pull_ups_inverted_rows": {
+      "path": "comprehensive/ready_australian_pull_ups_inverted_rows.wav",
+      "message": "Get ready for Australian Pull-Ups (Inverted Rows)."
+    },
+    "transition_australian_pull_ups_inverted_rows": {
+      "path": "comprehensive/transition_australian_pull_ups_inverted_rows.wav",
+      "message": "Transition to Australian Pull-Ups (Inverted Rows)."
+    },
+    "explain_australian_pull_ups_inverted_rows": {
+      "path": "comprehensive/explain_australian_pull_ups_inverted_rows.wav",
+      "message": "Australian Pull-Ups (Inverted Rows): Horizontal pulling strength."
+    },
+    "coach_australian_pull_ups_inverted_rows": {
+      "path": "comprehensive/coach_australian_pull_ups_inverted_rows.wav",
+      "message": "Australian Pull-Ups (Inverted Rows). Execute with perfect form and control."
+    },
+    "perform_floor_sliders___pulls": {
+      "path": "comprehensive/perform_floor_sliders___pulls.wav",
+      "message": "Perform Floor Sliders / Pulls."
+    },
+    "ready_floor_sliders___pulls": {
+      "path": "comprehensive/ready_floor_sliders___pulls.wav",
+      "message": "Get ready for Floor Sliders / Pulls."
+    },
+    "transition_floor_sliders___pulls": {
+      "path": "comprehensive/transition_floor_sliders___pulls.wav",
+      "message": "Transition to Floor Sliders / Pulls."
+    },
+    "explain_floor_sliders___pulls": {
+      "path": "comprehensive/explain_floor_sliders___pulls.wav",
+      "message": "Floor Sliders / Pulls: Lying prone, pull body forward using lats against floor friction."
+    },
+    "coach_floor_sliders___pulls": {
+      "path": "comprehensive/coach_floor_sliders___pulls.wav",
+      "message": "Floor Sliders / Pulls. Execute with perfect form and control."
+    },
+    "perform_barbell_rows": {
+      "path": "comprehensive/perform_barbell_rows.wav",
+      "message": "Perform Barbell Rows."
+    },
+    "ready_barbell_rows": {
+      "path": "comprehensive/ready_barbell_rows.wav",
+      "message": "Get ready for Barbell Rows."
+    },
+    "transition_barbell_rows": {
+      "path": "comprehensive/transition_barbell_rows.wav",
+      "message": "Transition to Barbell Rows."
+    },
+    "explain_barbell_rows": {
+      "path": "comprehensive/explain_barbell_rows.wav",
+      "message": "Barbell Rows: Thickens the back."
+    },
+    "coach_barbell_rows": {
+      "path": "comprehensive/coach_barbell_rows.wav",
+      "message": "Barbell Rows. Execute with perfect form and control."
+    },
+    "perform_lat_pulldowns": {
+      "path": "comprehensive/perform_lat_pulldowns.wav",
+      "message": "Perform Lat Pulldowns."
+    },
+    "ready_lat_pulldowns": {
+      "path": "comprehensive/ready_lat_pulldowns.wav",
+      "message": "Get ready for Lat Pulldowns."
+    },
+    "transition_lat_pulldowns": {
+      "path": "comprehensive/transition_lat_pulldowns.wav",
+      "message": "Transition to Lat Pulldowns."
+    },
+    "explain_lat_pulldowns": {
+      "path": "comprehensive/explain_lat_pulldowns.wav",
+      "message": "Lat Pulldowns: Vertical pull volume."
+    },
+    "coach_lat_pulldowns": {
+      "path": "comprehensive/coach_lat_pulldowns.wav",
+      "message": "Lat Pulldowns. Execute with perfect form and control."
+    },
+    "perform_face_pulls": {
+      "path": "comprehensive/perform_face_pulls.wav",
+      "message": "Perform Face Pulls."
+    },
+    "ready_face_pulls": {
+      "path": "comprehensive/ready_face_pulls.wav",
+      "message": "Get ready for Face Pulls."
+    },
+    "transition_face_pulls": {
+      "path": "comprehensive/transition_face_pulls.wav",
+      "message": "Transition to Face Pulls."
+    },
+    "explain_face_pulls": {
+      "path": "comprehensive/explain_face_pulls.wav",
+      "message": "Face Pulls: Rotator cuff health and rear delts."
+    },
+    "coach_face_pulls": {
+      "path": "comprehensive/coach_face_pulls.wav",
+      "message": "Face Pulls. Execute with perfect form and control."
+    },
+    "perform_dumbbell_pullovers": {
+      "path": "comprehensive/perform_dumbbell_pullovers.wav",
+      "message": "Perform Dumbbell Pullovers."
+    },
+    "ready_dumbbell_pullovers": {
+      "path": "comprehensive/ready_dumbbell_pullovers.wav",
+      "message": "Get ready for Dumbbell Pullovers."
+    },
+    "transition_dumbbell_pullovers": {
+      "path": "comprehensive/transition_dumbbell_pullovers.wav",
+      "message": "Transition to Dumbbell Pullovers."
+    },
+    "explain_dumbbell_pullovers": {
+      "path": "comprehensive/explain_dumbbell_pullovers.wav",
+      "message": "Dumbbell Pullovers: Lat stretch under load."
+    },
+    "coach_dumbbell_pullovers": {
+      "path": "comprehensive/coach_dumbbell_pullovers.wav",
+      "message": "Dumbbell Pullovers. Execute with perfect form and control."
+    },
+    "perform_reverse_snow_angels": {
+      "path": "comprehensive/perform_reverse_snow_angels.wav",
+      "message": "Perform Reverse Snow Angels."
+    },
+    "ready_reverse_snow_angels": {
+      "path": "comprehensive/ready_reverse_snow_angels.wav",
+      "message": "Get ready for Reverse Snow Angels."
+    },
+    "transition_reverse_snow_angels": {
+      "path": "comprehensive/transition_reverse_snow_angels.wav",
+      "message": "Transition to Reverse Snow Angels."
+    },
+    "explain_reverse_snow_angels": {
+      "path": "comprehensive/explain_reverse_snow_angels.wav",
+      "message": "Reverse Snow Angels: Time under tension for Rhomboids and Rear Delts."
+    },
+    "coach_reverse_snow_angels": {
+      "path": "comprehensive/coach_reverse_snow_angels.wav",
+      "message": "Reverse Snow Angels. Execute with perfect form and control."
+    },
+    "perform_bicep_curls_barbell_db": {
+      "path": "comprehensive/perform_bicep_curls_barbell_db.wav",
+      "message": "Perform Bicep Curls (Barbell/DB)."
+    },
+    "ready_bicep_curls_barbell_db": {
+      "path": "comprehensive/ready_bicep_curls_barbell_db.wav",
+      "message": "Get ready for Bicep Curls (Barbell/DB)."
+    },
+    "transition_bicep_curls_barbell_db": {
+      "path": "comprehensive/transition_bicep_curls_barbell_db.wav",
+      "message": "Transition to Bicep Curls (Barbell/DB)."
+    },
+    "explain_bicep_curls_barbell_db": {
+      "path": "comprehensive/explain_bicep_curls_barbell_db.wav",
+      "message": "Bicep Curls (Barbell/DB): Direct bicep work."
+    },
+    "coach_bicep_curls_barbell_db": {
+      "path": "comprehensive/coach_bicep_curls_barbell_db.wav",
+      "message": "Bicep Curls (Barbell/DB). Execute with perfect form and control."
+    },
+    "perform_bulgarian_split_squat": {
+      "path": "comprehensive/perform_bulgarian_split_squat.wav",
+      "message": "Perform Bulgarian Split Squat."
+    },
+    "ready_bulgarian_split_squat": {
+      "path": "comprehensive/ready_bulgarian_split_squat.wav",
+      "message": "Get ready for Bulgarian Split Squat."
+    },
+    "transition_bulgarian_split_squat": {
+      "path": "comprehensive/transition_bulgarian_split_squat.wav",
+      "message": "Transition to Bulgarian Split Squat."
+    },
+    "explain_bulgarian_split_squat": {
+      "path": "comprehensive/explain_bulgarian_split_squat.wav",
+      "message": "Bulgarian Split Squat: The King of legs. Fixes imbalances."
+    },
+    "coach_bulgarian_split_squat": {
+      "path": "comprehensive/coach_bulgarian_split_squat.wav",
+      "message": "Bulgarian Split Squat. Execute with perfect form and control."
+    },
+    "perform_shrimp_squat": {
+      "path": "comprehensive/perform_shrimp_squat.wav",
+      "message": "Perform Shrimp Squat."
+    },
+    "ready_shrimp_squat": {
+      "path": "comprehensive/ready_shrimp_squat.wav",
+      "message": "Get ready for Shrimp Squat."
+    },
+    "transition_shrimp_squat": {
+      "path": "comprehensive/transition_shrimp_squat.wav",
+      "message": "Transition to Shrimp Squat."
+    },
+    "explain_shrimp_squat": {
+      "path": "comprehensive/explain_shrimp_squat.wav",
+      "message": "Shrimp Squat: Quads/Patellar tendon resilience."
+    },
+    "coach_shrimp_squat": {
+      "path": "comprehensive/coach_shrimp_squat.wav",
+      "message": "Shrimp Squat. Execute with perfect form and control."
+    },
+    "perform_pistol_squat": {
+      "path": "comprehensive/perform_pistol_squat.wav",
+      "message": "Perform Pistol Squat."
+    },
+    "ready_pistol_squat": {
+      "path": "comprehensive/ready_pistol_squat.wav",
+      "message": "Get ready for Pistol Squat."
+    },
+    "transition_pistol_squat": {
+      "path": "comprehensive/transition_pistol_squat.wav",
+      "message": "Transition to Pistol Squat."
+    },
+    "explain_pistol_squat": {
+      "path": "comprehensive/explain_pistol_squat.wav",
+      "message": "Pistol Squat: Single leg mastery."
+    },
+    "coach_pistol_squat": {
+      "path": "comprehensive/coach_pistol_squat.wav",
+      "message": "Pistol Squat. Execute with perfect form and control."
+    },
+    "perform_540_tornado_kick": {
+      "path": "comprehensive/perform_540_tornado_kick.wav",
+      "message": "Perform 540 Tornado Kick."
+    },
+    "ready_540_tornado_kick": {
+      "path": "comprehensive/ready_540_tornado_kick.wav",
+      "message": "Get ready for 540 Tornado Kick."
+    },
+    "transition_540_tornado_kick": {
+      "path": "comprehensive/transition_540_tornado_kick.wav",
+      "message": "Transition to 540 Tornado Kick."
+    },
+    "explain_540_tornado_kick": {
+      "path": "comprehensive/explain_540_tornado_kick.wav",
+      "message": "540 Tornado Kick: Dynamic power and coordination."
+    },
+    "coach_540_tornado_kick": {
+      "path": "comprehensive/coach_540_tornado_kick.wav",
+      "message": "540 Tornado Kick. Execute with perfect form and control."
+    },
+    "perform_jump_lunges": {
+      "path": "comprehensive/perform_jump_lunges.wav",
+      "message": "Perform Jump Lunges."
+    },
+    "ready_jump_lunges": {
+      "path": "comprehensive/ready_jump_lunges.wav",
+      "message": "Get ready for Jump Lunges."
+    },
+    "transition_jump_lunges": {
+      "path": "comprehensive/transition_jump_lunges.wav",
+      "message": "Transition to Jump Lunges."
+    },
+    "explain_jump_lunges": {
+      "path": "comprehensive/explain_jump_lunges.wav",
+      "message": "Jump Lunges: Explosive endurance."
+    },
+    "coach_jump_lunges": {
+      "path": "comprehensive/coach_jump_lunges.wav",
+      "message": "Jump Lunges. Execute with perfect form and control."
+    },
+    "perform_barbell_squat": {
+      "path": "comprehensive/perform_barbell_squat.wav",
+      "message": "Perform Barbell Squat."
+    },
+    "ready_barbell_squat": {
+      "path": "comprehensive/ready_barbell_squat.wav",
+      "message": "Get ready for Barbell Squat."
+    },
+    "transition_barbell_squat": {
+      "path": "comprehensive/transition_barbell_squat.wav",
+      "message": "Transition to Barbell Squat."
+    },
+    "explain_barbell_squat": {
+      "path": "comprehensive/explain_barbell_squat.wav",
+      "message": "Barbell Squat: Absolute leg strength."
+    },
+    "coach_barbell_squat": {
+      "path": "comprehensive/coach_barbell_squat.wav",
+      "message": "Barbell Squat. Execute with perfect form and control."
+    },
+    "perform_deadlift": {
+      "path": "comprehensive/perform_deadlift.wav",
+      "message": "Perform Deadlift."
+    },
+    "ready_deadlift": {
+      "path": "comprehensive/ready_deadlift.wav",
+      "message": "Get ready for Deadlift."
+    },
+    "transition_deadlift": {
+      "path": "comprehensive/transition_deadlift.wav",
+      "message": "Transition to Deadlift."
+    },
+    "explain_deadlift": {
+      "path": "comprehensive/explain_deadlift.wav",
+      "message": "Deadlift: Posterior chain dominance."
+    },
+    "coach_deadlift": {
+      "path": "comprehensive/coach_deadlift.wav",
+      "message": "Deadlift. Execute with perfect form and control."
+    },
+    "perform_leg_press": {
+      "path": "comprehensive/perform_leg_press.wav",
+      "message": "Perform Leg Press."
+    },
+    "ready_leg_press": {
+      "path": "comprehensive/ready_leg_press.wav",
+      "message": "Get ready for Leg Press."
+    },
+    "transition_leg_press": {
+      "path": "comprehensive/transition_leg_press.wav",
+      "message": "Transition to Leg Press."
+    },
+    "explain_leg_press": {
+      "path": "comprehensive/explain_leg_press.wav",
+      "message": "Leg Press: Volume loading for quads without spinal load."
+    },
+    "coach_leg_press": {
+      "path": "comprehensive/coach_leg_press.wav",
+      "message": "Leg Press. Execute with perfect form and control."
+    },
+    "perform_leg_curls_machine": {
+      "path": "comprehensive/perform_leg_curls_machine.wav",
+      "message": "Perform Leg Curls (Machine)."
+    },
+    "ready_leg_curls_machine": {
+      "path": "comprehensive/ready_leg_curls_machine.wav",
+      "message": "Get ready for Leg Curls (Machine)."
+    },
+    "transition_leg_curls_machine": {
+      "path": "comprehensive/transition_leg_curls_machine.wav",
+      "message": "Transition to Leg Curls (Machine)."
+    },
+    "explain_leg_curls_machine": {
+      "path": "comprehensive/explain_leg_curls_machine.wav",
+      "message": "Leg Curls (Machine): Hamstring isolation."
+    },
+    "coach_leg_curls_machine": {
+      "path": "comprehensive/coach_leg_curls_machine.wav",
+      "message": "Leg Curls (Machine). Execute with perfect form and control."
+    },
+    "perform_nordic_hamstring_negatives": {
+      "path": "comprehensive/perform_nordic_hamstring_negatives.wav",
+      "message": "Perform Nordic Hamstring Negatives."
+    },
+    "ready_nordic_hamstring_negatives": {
+      "path": "comprehensive/ready_nordic_hamstring_negatives.wav",
+      "message": "Get ready for Nordic Hamstring Negatives."
+    },
+    "transition_nordic_hamstring_negatives": {
+      "path": "comprehensive/transition_nordic_hamstring_negatives.wav",
+      "message": "Transition to Nordic Hamstring Negatives."
+    },
+    "explain_nordic_hamstring_negatives": {
+      "path": "comprehensive/explain_nordic_hamstring_negatives.wav",
+      "message": "Nordic Hamstring Negatives: Bulletproofs hamstrings."
+    },
+    "coach_nordic_hamstring_negatives": {
+      "path": "comprehensive/coach_nordic_hamstring_negatives.wav",
+      "message": "Nordic Hamstring Negatives. Execute with perfect form and control."
+    },
+    "perform_shadow_boxing_high_intensity": {
+      "path": "comprehensive/perform_shadow_boxing_high_intensity.wav",
+      "message": "Perform Shadow Boxing (High Intensity)."
+    },
+    "ready_shadow_boxing_high_intensity": {
+      "path": "comprehensive/ready_shadow_boxing_high_intensity.wav",
+      "message": "Get ready for Shadow Boxing (High Intensity)."
+    },
+    "transition_shadow_boxing_high_intensity": {
+      "path": "comprehensive/transition_shadow_boxing_high_intensity.wav",
+      "message": "Transition to Shadow Boxing (High Intensity)."
+    },
+    "explain_shadow_boxing_high_intensity": {
+      "path": "comprehensive/explain_shadow_boxing_high_intensity.wav",
+      "message": "Shadow Boxing (High Intensity): Metabolic conditioning."
+    },
+    "coach_shadow_boxing_high_intensity": {
+      "path": "comprehensive/coach_shadow_boxing_high_intensity.wav",
+      "message": "Shadow Boxing (High Intensity). Execute with perfect form and control."
+    },
+    "perform_sprawl_to_brawl": {
+      "path": "comprehensive/perform_sprawl_to_brawl.wav",
+      "message": "Perform Sprawl-to-Brawl."
+    },
+    "ready_sprawl_to_brawl": {
+      "path": "comprehensive/ready_sprawl_to_brawl.wav",
+      "message": "Get ready for Sprawl-to-Brawl."
+    },
+    "transition_sprawl_to_brawl": {
+      "path": "comprehensive/transition_sprawl_to_brawl.wav",
+      "message": "Transition to Sprawl-to-Brawl."
+    },
+    "explain_sprawl_to_brawl": {
+      "path": "comprehensive/explain_sprawl_to_brawl.wav",
+      "message": "Sprawl-to-Brawl: MMA specific conditioning. Takedown defense."
+    },
+    "coach_sprawl_to_brawl": {
+      "path": "comprehensive/coach_sprawl_to_brawl.wav",
+      "message": "Sprawl-to-Brawl. Execute with perfect form and control."
+    },
+    "perform_sprints": {
+      "path": "comprehensive/perform_sprints.wav",
+      "message": "Perform Sprints."
+    },
+    "ready_sprints": {
+      "path": "comprehensive/ready_sprints.wav",
+      "message": "Get ready for Sprints."
+    },
+    "transition_sprints": {
+      "path": "comprehensive/transition_sprints.wav",
+      "message": "Transition to Sprints."
+    },
+    "explain_sprints": {
+      "path": "comprehensive/explain_sprints.wav",
+      "message": "Sprints: Maximal output."
+    },
+    "coach_sprints": {
+      "path": "comprehensive/coach_sprints.wav",
+      "message": "Sprints. Execute with perfect form and control."
+    },
+    "perform_rowing_machine": {
+      "path": "comprehensive/perform_rowing_machine.wav",
+      "message": "Perform Rowing Machine."
+    },
+    "ready_rowing_machine": {
+      "path": "comprehensive/ready_rowing_machine.wav",
+      "message": "Get ready for Rowing Machine."
+    },
+    "transition_rowing_machine": {
+      "path": "comprehensive/transition_rowing_machine.wav",
+      "message": "Transition to Rowing Machine."
+    },
+    "explain_rowing_machine": {
+      "path": "comprehensive/explain_rowing_machine.wav",
+      "message": "Rowing Machine: Full body conditioning."
+    },
+    "coach_rowing_machine": {
+      "path": "comprehensive/coach_rowing_machine.wav",
+      "message": "Rowing Machine. Execute with perfect form and control."
+    },
+    "perform_hanging_leg_raises": {
+      "path": "comprehensive/perform_hanging_leg_raises.wav",
+      "message": "Perform Hanging Leg Raises."
+    },
+    "ready_hanging_leg_raises": {
+      "path": "comprehensive/ready_hanging_leg_raises.wav",
+      "message": "Get ready for Hanging Leg Raises."
+    },
+    "transition_hanging_leg_raises": {
+      "path": "comprehensive/transition_hanging_leg_raises.wav",
+      "message": "Transition to Hanging Leg Raises."
+    },
+    "explain_hanging_leg_raises": {
+      "path": "comprehensive/explain_hanging_leg_raises.wav",
+      "message": "Hanging Leg Raises: Lower abs and hip flexors."
+    },
+    "coach_hanging_leg_raises": {
+      "path": "comprehensive/coach_hanging_leg_raises.wav",
+      "message": "Hanging Leg Raises. Execute with perfect form and control."
+    },
+    "perform_dragon_flags": {
+      "path": "comprehensive/perform_dragon_flags.wav",
+      "message": "Perform Dragon Flags."
+    },
+    "ready_dragon_flags": {
+      "path": "comprehensive/ready_dragon_flags.wav",
+      "message": "Get ready for Dragon Flags."
+    },
+    "transition_dragon_flags": {
+      "path": "comprehensive/transition_dragon_flags.wav",
+      "message": "Transition to Dragon Flags."
+    },
+    "explain_dragon_flags": {
+      "path": "comprehensive/explain_dragon_flags.wav",
+      "message": "Dragon Flags: Bruce Lee's favorite. Total core tension."
+    },
+    "coach_dragon_flags": {
+      "path": "comprehensive/coach_dragon_flags.wav",
+      "message": "Dragon Flags. Execute with perfect form and control."
+    },
+    "perform_russian_twists": {
+      "path": "comprehensive/perform_russian_twists.wav",
+      "message": "Perform Russian Twists."
+    },
+    "ready_russian_twists": {
+      "path": "comprehensive/ready_russian_twists.wav",
+      "message": "Get ready for Russian Twists."
+    },
+    "transition_russian_twists": {
+      "path": "comprehensive/transition_russian_twists.wav",
+      "message": "Transition to Russian Twists."
+    },
+    "explain_russian_twists": {
+      "path": "comprehensive/explain_russian_twists.wav",
+      "message": "Russian Twists: Rotational control."
+    },
+    "coach_russian_twists": {
+      "path": "comprehensive/coach_russian_twists.wav",
+      "message": "Russian Twists. Execute with perfect form and control."
+    },
+    "warmup_push_rowing_machine___jump_rope": {
+      "path": "comprehensive/warmup_push_rowing_machine___jump_rope.wav",
+      "message": "Warmup with Rowing Machine / Jump Rope."
+    },
+    "explain_warmup_rowing_machine___jump_rope": {
+      "path": "comprehensive/explain_warmup_rowing_machine___jump_rope.wav",
+      "message": "Rowing Machine / Jump Rope: General body temp raise."
+    },
+    "transition_warmup_rowing_machine___jump_rope": {
+      "path": "comprehensive/transition_warmup_rowing_machine___jump_rope.wav",
+      "message": "Transition to warmup: Rowing Machine / Jump Rope."
+    },
+    "warmup_push_shoulder_dislocates": {
+      "path": "comprehensive/warmup_push_shoulder_dislocates.wav",
+      "message": "Warmup with Shoulder Dislocates."
+    },
+    "explain_warmup_shoulder_dislocates": {
+      "path": "comprehensive/explain_warmup_shoulder_dislocates.wav",
+      "message": "Shoulder Dislocates: Open shoulder girdle."
+    },
+    "transition_warmup_shoulder_dislocates": {
+      "path": "comprehensive/transition_warmup_shoulder_dislocates.wav",
+      "message": "Transition to warmup: Shoulder Dislocates."
+    },
+    "warmup_push_wrist_rocks": {
+      "path": "comprehensive/warmup_push_wrist_rocks.wav",
+      "message": "Warmup with Wrist Rocks."
+    },
+    "explain_warmup_wrist_rocks": {
+      "path": "comprehensive/explain_warmup_wrist_rocks.wav",
+      "message": "Wrist Rocks: Prep wrists for loading."
+    },
+    "transition_warmup_wrist_rocks": {
+      "path": "comprehensive/transition_warmup_wrist_rocks.wav",
+      "message": "Transition to warmup: Wrist Rocks."
+    },
+    "warmup_push_explosive_jumps_claps": {
+      "path": "comprehensive/warmup_push_explosive_jumps_claps.wav",
+      "message": "Warmup with Explosive Jumps/Claps."
+    },
+    "explain_warmup_explosive_jumps_claps": {
+      "path": "comprehensive/explain_warmup_explosive_jumps_claps.wav",
+      "message": "Explosive Jumps/Claps: Wake up the nervous system."
+    },
+    "transition_warmup_explosive_jumps_claps": {
+      "path": "comprehensive/transition_warmup_explosive_jumps_claps.wav",
+      "message": "Transition to warmup: Explosive Jumps/Claps."
+    },
+    "warmup_pull_rowing_machine___jump_rope": {
+      "path": "comprehensive/warmup_pull_rowing_machine___jump_rope.wav",
+      "message": "Warmup with Rowing Machine / Jump Rope."
+    },
+    "warmup_pull_scapular_pull_ups": {
+      "path": "comprehensive/warmup_pull_scapular_pull_ups.wav",
+      "message": "Warmup with Scapular Pull-Ups."
+    },
+    "explain_warmup_scapular_pull_ups": {
+      "path": "comprehensive/explain_warmup_scapular_pull_ups.wav",
+      "message": "Scapular Pull-Ups: Prep for vertical pulling."
+    },
+    "transition_warmup_scapular_pull_ups": {
+      "path": "comprehensive/transition_warmup_scapular_pull_ups.wav",
+      "message": "Transition to warmup: Scapular Pull-Ups."
+    },
+    "warmup_pull_explosive_jumps_claps": {
+      "path": "comprehensive/warmup_pull_explosive_jumps_claps.wav",
+      "message": "Warmup with Explosive Jumps/Claps."
+    },
+    "warmup_legs_rowing_machine___jump_rope": {
+      "path": "comprehensive/warmup_legs_rowing_machine___jump_rope.wav",
+      "message": "Warmup with Rowing Machine / Jump Rope."
+    },
+    "warmup_legs_hip_90_90_switches": {
+      "path": "comprehensive/warmup_legs_hip_90_90_switches.wav",
+      "message": "Warmup with Hip 90/90 Switches."
+    },
+    "explain_warmup_hip_90_90_switches": {
+      "path": "comprehensive/explain_warmup_hip_90_90_switches.wav",
+      "message": "Hip 90/90 Switches: Hip internal/external rotation."
+    },
+    "transition_warmup_hip_90_90_switches": {
+      "path": "comprehensive/transition_warmup_hip_90_90_switches.wav",
+      "message": "Transition to warmup: Hip 90/90 Switches."
+    },
+    "warmup_legs_explosive_jumps_claps": {
+      "path": "comprehensive/warmup_legs_explosive_jumps_claps.wav",
+      "message": "Warmup with Explosive Jumps/Claps."
+    },
+    "warmup_core_and_cardio_rowing_machine___jump_rope": {
+      "path": "comprehensive/warmup_core_and_cardio_rowing_machine___jump_rope.wav",
+      "message": "Warmup with Rowing Machine / Jump Rope."
+    },
+    "warmup_core_and_cardio_explosive_jumps_claps": {
+      "path": "comprehensive/warmup_core_and_cardio_explosive_jumps_claps.wav",
+      "message": "Warmup with Explosive Jumps/Claps."
+    },
+    "cooldown_push_box_breathing": {
+      "path": "comprehensive/cooldown_push_box_breathing.wav",
+      "message": "Cooldown with Box Breathing."
+    },
+    "explain_cooldown_box_breathing": {
+      "path": "comprehensive/explain_cooldown_box_breathing.wav",
+      "message": "Box Breathing: Switch to recovery mode."
+    },
+    "transition_cooldown_box_breathing": {
+      "path": "comprehensive/transition_cooldown_box_breathing.wav",
+      "message": "Transition to cooldown: Box Breathing."
+    },
+    "cooldown_push_doorway/wall_pec_stretch": {
+      "path": "comprehensive/cooldown_push_doorway/wall_pec_stretch.wav",
+      "message": "Cooldown with Doorway/Wall Pec Stretch."
+    },
+    "explain_cooldown_doorway/wall_pec_stretch": {
+      "path": "comprehensive/explain_cooldown_doorway/wall_pec_stretch.wav",
+      "message": "Doorway/Wall Pec Stretch: Open chest."
+    },
+    "transition_cooldown_doorway/wall_pec_stretch": {
+      "path": "comprehensive/transition_cooldown_doorway/wall_pec_stretch.wav",
+      "message": "Transition to cooldown: Doorway/Wall Pec Stretch."
+    },
+    "cooldown_pull_box_breathing": {
+      "path": "comprehensive/cooldown_pull_box_breathing.wav",
+      "message": "Cooldown with Box Breathing."
+    },
+    "cooldown_pull_lat_hang_/_child's_pose": {
+      "path": "comprehensive/cooldown_pull_lat_hang_/_child's_pose.wav",
+      "message": "Cooldown with Lat Hang / Child's Pose."
+    },
+    "explain_cooldown_lat_hang_/_child's_pose": {
+      "path": "comprehensive/explain_cooldown_lat_hang_/_child's_pose.wav",
+      "message": "Lat Hang / Child's Pose: Decompress spine and lats."
+    },
+    "transition_cooldown_lat_hang_/_child's_pose": {
+      "path": "comprehensive/transition_cooldown_lat_hang_/_child's_pose.wav",
+      "message": "Transition to cooldown: Lat Hang / Child's Pose."
+    },
+    "cooldown_legs_box_breathing": {
+      "path": "comprehensive/cooldown_legs_box_breathing.wav",
+      "message": "Cooldown with Box Breathing."
+    },
+    "cooldown_legs_pigeon_pose": {
+      "path": "comprehensive/cooldown_legs_pigeon_pose.wav",
+      "message": "Cooldown with Pigeon Pose."
+    },
+    "explain_cooldown_pigeon_pose": {
+      "path": "comprehensive/explain_cooldown_pigeon_pose.wav",
+      "message": "Pigeon Pose: Deep glute stretch."
+    },
+    "transition_cooldown_pigeon_pose": {
+      "path": "comprehensive/transition_cooldown_pigeon_pose.wav",
+      "message": "Transition to cooldown: Pigeon Pose."
+    },
+    "cooldown_core_and_cardio_box_breathing": {
+      "path": "comprehensive/cooldown_core_and_cardio_box_breathing.wav",
+      "message": "Cooldown with Box Breathing."
+    },
+    "focus_form": {
+      "path": "comprehensive/focus_form.wav",
+      "message": "Focus on form over speed. Quality beats quantity."
+    },
+    "control_movement": {
+      "path": "comprehensive/control_movement.wav",
+      "message": "Control the movement. No momentum cheating."
+    },
+    "full_range": {
+      "path": "comprehensive/full_range.wav",
+      "message": "Use full range of motion. No partial reps."
+    },
+    "breath_control": {
+      "path": "comprehensive/breath_control.wav",
+      "message": "Breathe steadily. In on effort, out on release."
+    },
+    "mind_muscle": {
+      "path": "comprehensive/mind_muscle.wav",
+      "message": "Feel the target muscles working."
+    },
+    "progressive_overload": {
+      "path": "comprehensive/progressive_overload.wav",
+      "message": "Progressive overload. Push your limits safely."
+    },
+    "listen_body": {
+      "path": "comprehensive/listen_body.wav",
+      "message": "Listen to your body. Adjust if anything hurts."
+    },
+    "modify_exercise": {
+      "path": "comprehensive/modify_exercise.wav",
+      "message": "Modify the exercise if you need to. That's smart training."
+    },
+    "rest_needed": {
+      "path": "comprehensive/rest_needed.wav",
+      "message": "If you need rest, take it. Recovery is part of training."
+    },
+    "form_first": {
+      "path": "comprehensive/form_first.wav",
+      "message": "Form first, intensity second. Build strength safely."
+    },
+    "push_limits": {
+      "path": "comprehensive/push_limits.wav",
+      "message": "Push your limits today, but respect your boundaries."
+    },
+    "strong_finish": {
+      "path": "comprehensive/strong_finish.wav",
+      "message": "Strong finish. You're stronger than you think."
+    },
+    "consistent_effort": {
+      "path": "comprehensive/consistent_effort.wav",
+      "message": "Consistent effort builds consistent results."
+    },
+    "embrace_discomfort": {
+      "path": "comprehensive/embrace_discomfort.wav",
+      "message": "Embrace the discomfort. That's where growth happens."
+    },
+    "trust_process": {
+      "path": "comprehensive/trust_process.wav",
+      "message": "Trust the process. Every rep counts."
+    },
+    "champion_mindset": {
+      "path": "comprehensive/champion_mindset.wav",
+      "message": "Champions are made in the difficult moments."
+    },
+    "tempo_control": {
+      "path": "comprehensive/tempo_control.wav",
+      "message": "Control your tempo. Slow and controlled."
+    },
+    "core_stability": {
+      "path": "comprehensive/core_stability.wav",
+      "message": "Brace your core. Stability creates strength."
+    },
+    "joint_alignment": {
+      "path": "comprehensive/joint_alignment.wav",
+      "message": "Watch your joint alignment. Protect your body."
+    },
+    "muscle_contraction": {
+      "path": "comprehensive/muscle_contraction.wav",
+      "message": "Squeeze and contract the target muscles."
+    },
+    "symmetrical_loading": {
+      "path": "comprehensive/symmetrical_loading.wav",
+      "message": "Maintain symmetrical loading. Balance is key."
+    },
+    "recovery_active": {
+      "path": "comprehensive/recovery_active.wav",
+      "message": "Recovery is when the magic happens. Embrace it."
+    },
+    "hydration_reminder": {
+      "path": "comprehensive/hydration_reminder.wav",
+      "message": "Stay hydrated. Water is performance."
+    },
+    "mental_focus": {
+      "path": "comprehensive/mental_focus.wav",
+      "message": "Mental focus equals physical performance."
+    },
+    "present_moment": {
+      "path": "comprehensive/present_moment.wav",
+      "message": "Stay present in the moment. One rep at a time."
+    },
+    "progressive_tension": {
+      "path": "comprehensive/progressive_tension.wav",
+      "message": "Build progressive tension throughout the set."
+    },
+    "neurological_firing": {
+      "path": "comprehensive/neurological_firing.wav",
+      "message": "Fire those neurological patterns. Make it crisp."
+    },
+    "biomechanical_efficiency": {
+      "path": "comprehensive/biomechanical_efficiency.wav",
+      "message": "Move with biomechanical efficiency."
+    },
+    "kinetic_chain": {
+      "path": "comprehensive/kinetic_chain.wav",
+      "message": "Think kinetic chain. Everything connects."
+    },
+    "session_flow": {
+      "path": "comprehensive/session_flow.wav",
+      "message": "Flow with the session. Let your body guide you."
+    },
+    "energy_conservation": {
+      "path": "comprehensive/energy_conservation.wav",
+      "message": "Conserve energy between exercises."
+    },
+    "recovery_strategy": {
+      "path": "comprehensive/recovery_strategy.wav",
+      "message": "Your recovery strategy is as important as your training."
+    },
+    "session_complete": {
+      "path": "comprehensive/session_complete.wav",
+      "message": "Session complete. Outstanding effort today."
+    }
+  },
+  "patterns": {
+    "perform_explosive_push_ups": "comprehensive/perform_explosive_push_ups.wav",
+    "ready_explosive_push_ups": "comprehensive/ready_explosive_push_ups.wav",
+    "transition_explosive_push_ups": "comprehensive/transition_explosive_push_ups.wav",
+    "explain_explosive_push_ups": "comprehensive/explain_explosive_push_ups.wav",
+    "coach_explosive_push_ups": "comprehensive/coach_explosive_push_ups.wav",
+    "perform_pike_push_ups": "comprehensive/perform_pike_push_ups.wav",
+    "ready_pike_push_ups": "comprehensive/ready_pike_push_ups.wav",
+    "transition_pike_push_ups": "comprehensive/transition_pike_push_ups.wav",
+    "explain_pike_push_ups": "comprehensive/explain_pike_push_ups.wav",
+    "coach_pike_push_ups": "comprehensive/coach_pike_push_ups.wav",
+    "perform_handstand_pushup_wall_assist": "comprehensive/perform_handstand_pushup_wall_assist.wav",
+    "ready_handstand_pushup_wall_assist": "comprehensive/ready_handstand_pushup_wall_assist.wav",
+    "transition_handstand_pushup_wall_assist": "comprehensive/transition_handstand_pushup_wall_assist.wav",
+    "explain_handstand_pushup_wall_assist": "comprehensive/explain_handstand_pushup_wall_assist.wav",
+    "coach_handstand_pushup_wall_assist": "comprehensive/coach_handstand_pushup_wall_assist.wav",
+    "perform_archer_push_ups": "comprehensive/perform_archer_push_ups.wav",
+    "ready_archer_push_ups": "comprehensive/ready_archer_push_ups.wav",
+    "transition_archer_push_ups": "comprehensive/transition_archer_push_ups.wav",
+    "explain_archer_push_ups": "comprehensive/explain_archer_push_ups.wav",
+    "coach_archer_push_ups": "comprehensive/coach_archer_push_ups.wav",
+    "perform_pseudo_planche_push_ups": "comprehensive/perform_pseudo_planche_push_ups.wav",
+    "ready_pseudo_planche_push_ups": "comprehensive/ready_pseudo_planche_push_ups.wav",
+    "transition_pseudo_planche_push_ups": "comprehensive/transition_pseudo_planche_push_ups.wav",
+    "explain_pseudo_planche_push_ups": "comprehensive/explain_pseudo_planche_push_ups.wav",
+    "coach_pseudo_planche_push_ups": "comprehensive/coach_pseudo_planche_push_ups.wav",
+    "perform_ring_dips": "comprehensive/perform_ring_dips.wav",
+    "ready_ring_dips": "comprehensive/ready_ring_dips.wav",
+    "transition_ring_dips": "comprehensive/transition_ring_dips.wav",
+    "explain_ring_dips": "comprehensive/explain_ring_dips.wav",
+    "coach_ring_dips": "comprehensive/coach_ring_dips.wav",
+    "perform_dips_bar": "comprehensive/perform_dips_bar.wav",
+    "ready_dips_bar": "comprehensive/ready_dips_bar.wav",
+    "transition_dips_bar": "comprehensive/transition_dips_bar.wav",
+    "explain_dips_bar": "comprehensive/explain_dips_bar.wav",
+    "coach_dips_bar": "comprehensive/coach_dips_bar.wav",
+    "perform_barbell_bench_press": "comprehensive/perform_barbell_bench_press.wav",
+    "ready_barbell_bench_press": "comprehensive/ready_barbell_bench_press.wav",
+    "transition_barbell_bench_press": "comprehensive/transition_barbell_bench_press.wav",
+    "explain_barbell_bench_press": "comprehensive/explain_barbell_bench_press.wav",
+    "coach_barbell_bench_press": "comprehensive/coach_barbell_bench_press.wav",
+    "perform_incline_dumbbell_press": "comprehensive/perform_incline_dumbbell_press.wav",
+    "ready_incline_dumbbell_press": "comprehensive/ready_incline_dumbbell_press.wav",
+    "transition_incline_dumbbell_press": "comprehensive/transition_incline_dumbbell_press.wav",
+    "explain_incline_dumbbell_press": "comprehensive/explain_incline_dumbbell_press.wav",
+    "coach_incline_dumbbell_press": "comprehensive/coach_incline_dumbbell_press.wav",
+    "perform_overhead_press_barbell": "comprehensive/perform_overhead_press_barbell.wav",
+    "ready_overhead_press_barbell": "comprehensive/ready_overhead_press_barbell.wav",
+    "transition_overhead_press_barbell": "comprehensive/transition_overhead_press_barbell.wav",
+    "explain_overhead_press_barbell": "comprehensive/explain_overhead_press_barbell.wav",
+    "coach_overhead_press_barbell": "comprehensive/coach_overhead_press_barbell.wav",
+    "perform_cable_flys": "comprehensive/perform_cable_flys.wav",
+    "ready_cable_flys": "comprehensive/ready_cable_flys.wav",
+    "transition_cable_flys": "comprehensive/transition_cable_flys.wav",
+    "explain_cable_flys": "comprehensive/explain_cable_flys.wav",
+    "coach_cable_flys": "comprehensive/coach_cable_flys.wav",
+    "perform_lateral_raises_cable_db": "comprehensive/perform_lateral_raises_cable_db.wav",
+    "ready_lateral_raises_cable_db": "comprehensive/ready_lateral_raises_cable_db.wav",
+    "transition_lateral_raises_cable_db": "comprehensive/transition_lateral_raises_cable_db.wav",
+    "explain_lateral_raises_cable_db": "comprehensive/explain_lateral_raises_cable_db.wav",
+    "coach_lateral_raises_cable_db": "comprehensive/coach_lateral_raises_cable_db.wav",
+    "perform_tricep_bows_tiger_bends": "comprehensive/perform_tricep_bows_tiger_bends.wav",
+    "ready_tricep_bows_tiger_bends": "comprehensive/ready_tricep_bows_tiger_bends.wav",
+    "transition_tricep_bows_tiger_bends": "comprehensive/transition_tricep_bows_tiger_bends.wav",
+    "explain_tricep_bows_tiger_bends": "comprehensive/explain_tricep_bows_tiger_bends.wav",
+    "coach_tricep_bows_tiger_bends": "comprehensive/coach_tricep_bows_tiger_bends.wav",
+    "perform_skullcrushers": "comprehensive/perform_skullcrushers.wav",
+    "ready_skullcrushers": "comprehensive/ready_skullcrushers.wav",
+    "transition_skullcrushers": "comprehensive/transition_skullcrushers.wav",
+    "explain_skullcrushers": "comprehensive/explain_skullcrushers.wav",
+    "coach_skullcrushers": "comprehensive/coach_skullcrushers.wav",
+    "perform_pull_ups": "comprehensive/perform_pull_ups.wav",
+    "ready_pull_ups": "comprehensive/ready_pull_ups.wav",
+    "transition_pull_ups": "comprehensive/transition_pull_ups.wav",
+    "explain_pull_ups": "comprehensive/explain_pull_ups.wav",
+    "coach_pull_ups": "comprehensive/coach_pull_ups.wav",
+    "perform_muscle_up": "comprehensive/perform_muscle_up.wav",
+    "ready_muscle_up": "comprehensive/ready_muscle_up.wav",
+    "transition_muscle_up": "comprehensive/transition_muscle_up.wav",
+    "explain_muscle_up": "comprehensive/explain_muscle_up.wav",
+    "coach_muscle_up": "comprehensive/coach_muscle_up.wav",
+    "perform_front_lever_tucks": "comprehensive/perform_front_lever_tucks.wav",
+    "ready_front_lever_tucks": "comprehensive/ready_front_lever_tucks.wav",
+    "transition_front_lever_tucks": "comprehensive/transition_front_lever_tucks.wav",
+    "explain_front_lever_tucks": "comprehensive/explain_front_lever_tucks.wav",
+    "coach_front_lever_tucks": "comprehensive/coach_front_lever_tucks.wav",
+    "perform_australian_pull_ups_inverted_rows": "comprehensive/perform_australian_pull_ups_inverted_rows.wav",
+    "ready_australian_pull_ups_inverted_rows": "comprehensive/ready_australian_pull_ups_inverted_rows.wav",
+    "transition_australian_pull_ups_inverted_rows": "comprehensive/transition_australian_pull_ups_inverted_rows.wav",
+    "explain_australian_pull_ups_inverted_rows": "comprehensive/explain_australian_pull_ups_inverted_rows.wav",
+    "coach_australian_pull_ups_inverted_rows": "comprehensive/coach_australian_pull_ups_inverted_rows.wav",
+    "perform_floor_sliders___pulls": "comprehensive/perform_floor_sliders___pulls.wav",
+    "ready_floor_sliders___pulls": "comprehensive/ready_floor_sliders___pulls.wav",
+    "transition_floor_sliders___pulls": "comprehensive/transition_floor_sliders___pulls.wav",
+    "explain_floor_sliders___pulls": "comprehensive/explain_floor_sliders___pulls.wav",
+    "coach_floor_sliders___pulls": "comprehensive/coach_floor_sliders___pulls.wav",
+    "perform_barbell_rows": "comprehensive/perform_barbell_rows.wav",
+    "ready_barbell_rows": "comprehensive/ready_barbell_rows.wav",
+    "transition_barbell_rows": "comprehensive/transition_barbell_rows.wav",
+    "explain_barbell_rows": "comprehensive/explain_barbell_rows.wav",
+    "coach_barbell_rows": "comprehensive/coach_barbell_rows.wav",
+    "perform_lat_pulldowns": "comprehensive/perform_lat_pulldowns.wav",
+    "ready_lat_pulldowns": "comprehensive/ready_lat_pulldowns.wav",
+    "transition_lat_pulldowns": "comprehensive/transition_lat_pulldowns.wav",
+    "explain_lat_pulldowns": "comprehensive/explain_lat_pulldowns.wav",
+    "coach_lat_pulldowns": "comprehensive/coach_lat_pulldowns.wav",
+    "perform_face_pulls": "comprehensive/perform_face_pulls.wav",
+    "ready_face_pulls": "comprehensive/ready_face_pulls.wav",
+    "transition_face_pulls": "comprehensive/transition_face_pulls.wav",
+    "explain_face_pulls": "comprehensive/explain_face_pulls.wav",
+    "coach_face_pulls": "comprehensive/coach_face_pulls.wav",
+    "perform_dumbbell_pullovers": "comprehensive/perform_dumbbell_pullovers.wav",
+    "ready_dumbbell_pullovers": "comprehensive/ready_dumbbell_pullovers.wav",
+    "transition_dumbbell_pullovers": "comprehensive/transition_dumbbell_pullovers.wav",
+    "explain_dumbbell_pullovers": "comprehensive/explain_dumbbell_pullovers.wav",
+    "coach_dumbbell_pullovers": "comprehensive/coach_dumbbell_pullovers.wav",
+    "perform_reverse_snow_angels": "comprehensive/perform_reverse_snow_angels.wav",
+    "ready_reverse_snow_angels": "comprehensive/ready_reverse_snow_angels.wav",
+    "transition_reverse_snow_angels": "comprehensive/transition_reverse_snow_angels.wav",
+    "explain_reverse_snow_angels": "comprehensive/explain_reverse_snow_angels.wav",
+    "coach_reverse_snow_angels": "comprehensive/coach_reverse_snow_angels.wav",
+    "perform_bicep_curls_barbell_db": "comprehensive/perform_bicep_curls_barbell_db.wav",
+    "ready_bicep_curls_barbell_db": "comprehensive/ready_bicep_curls_barbell_db.wav",
+    "transition_bicep_curls_barbell_db": "comprehensive/transition_bicep_curls_barbell_db.wav",
+    "explain_bicep_curls_barbell_db": "comprehensive/explain_bicep_curls_barbell_db.wav",
+    "coach_bicep_curls_barbell_db": "comprehensive/coach_bicep_curls_barbell_db.wav",
+    "perform_bulgarian_split_squat": "comprehensive/perform_bulgarian_split_squat.wav",
+    "ready_bulgarian_split_squat": "comprehensive/ready_bulgarian_split_squat.wav",
+    "transition_bulgarian_split_squat": "comprehensive/transition_bulgarian_split_squat.wav",
+    "explain_bulgarian_split_squat": "comprehensive/explain_bulgarian_split_squat.wav",
+    "coach_bulgarian_split_squat": "comprehensive/coach_bulgarian_split_squat.wav",
+    "perform_shrimp_squat": "comprehensive/perform_shrimp_squat.wav",
+    "ready_shrimp_squat": "comprehensive/ready_shrimp_squat.wav",
+    "transition_shrimp_squat": "comprehensive/transition_shrimp_squat.wav",
+    "explain_shrimp_squat": "comprehensive/explain_shrimp_squat.wav",
+    "coach_shrimp_squat": "comprehensive/coach_shrimp_squat.wav",
+    "perform_pistol_squat": "comprehensive/perform_pistol_squat.wav",
+    "ready_pistol_squat": "comprehensive/ready_pistol_squat.wav",
+    "transition_pistol_squat": "comprehensive/transition_pistol_squat.wav",
+    "explain_pistol_squat": "comprehensive/explain_pistol_squat.wav",
+    "coach_pistol_squat": "comprehensive/coach_pistol_squat.wav",
+    "perform_540_tornado_kick": "comprehensive/perform_540_tornado_kick.wav",
+    "ready_540_tornado_kick": "comprehensive/ready_540_tornado_kick.wav",
+    "transition_540_tornado_kick": "comprehensive/transition_540_tornado_kick.wav",
+    "explain_540_tornado_kick": "comprehensive/explain_540_tornado_kick.wav",
+    "coach_540_tornado_kick": "comprehensive/coach_540_tornado_kick.wav",
+    "perform_jump_lunges": "comprehensive/perform_jump_lunges.wav",
+    "ready_jump_lunges": "comprehensive/ready_jump_lunges.wav",
+    "transition_jump_lunges": "comprehensive/transition_jump_lunges.wav",
+    "explain_jump_lunges": "comprehensive/explain_jump_lunges.wav",
+    "coach_jump_lunges": "comprehensive/coach_jump_lunges.wav",
+    "perform_barbell_squat": "comprehensive/perform_barbell_squat.wav",
+    "ready_barbell_squat": "comprehensive/ready_barbell_squat.wav",
+    "transition_barbell_squat": "comprehensive/transition_barbell_squat.wav",
+    "explain_barbell_squat": "comprehensive/explain_barbell_squat.wav",
+    "coach_barbell_squat": "comprehensive/coach_barbell_squat.wav",
+    "perform_deadlift": "comprehensive/perform_deadlift.wav",
+    "ready_deadlift": "comprehensive/ready_deadlift.wav",
+    "transition_deadlift": "comprehensive/transition_deadlift.wav",
+    "explain_deadlift": "comprehensive/explain_deadlift.wav",
+    "coach_deadlift": "comprehensive/coach_deadlift.wav",
+    "perform_leg_press": "comprehensive/perform_leg_press.wav",
+    "ready_leg_press": "comprehensive/ready_leg_press.wav",
+    "transition_leg_press": "comprehensive/transition_leg_press.wav",
+    "explain_leg_press": "comprehensive/explain_leg_press.wav",
+    "coach_leg_press": "comprehensive/coach_leg_press.wav",
+    "perform_leg_curls_machine": "comprehensive/perform_leg_curls_machine.wav",
+    "ready_leg_curls_machine": "comprehensive/ready_leg_curls_machine.wav",
+    "transition_leg_curls_machine": "comprehensive/transition_leg_curls_machine.wav",
+    "explain_leg_curls_machine": "comprehensive/explain_leg_curls_machine.wav",
+    "coach_leg_curls_machine": "comprehensive/coach_leg_curls_machine.wav",
+    "perform_nordic_hamstring_negatives": "comprehensive/perform_nordic_hamstring_negatives.wav",
+    "ready_nordic_hamstring_negatives": "comprehensive/ready_nordic_hamstring_negatives.wav",
+    "transition_nordic_hamstring_negatives": "comprehensive/transition_nordic_hamstring_negatives.wav",
+    "explain_nordic_hamstring_negatives": "comprehensive/explain_nordic_hamstring_negatives.wav",
+    "coach_nordic_hamstring_negatives": "comprehensive/coach_nordic_hamstring_negatives.wav",
+    "perform_shadow_boxing_high_intensity": "comprehensive/perform_shadow_boxing_high_intensity.wav",
+    "ready_shadow_boxing_high_intensity": "comprehensive/ready_shadow_boxing_high_intensity.wav",
+    "transition_shadow_boxing_high_intensity": "comprehensive/transition_shadow_boxing_high_intensity.wav",
+    "explain_shadow_boxing_high_intensity": "comprehensive/explain_shadow_boxing_high_intensity.wav",
+    "coach_shadow_boxing_high_intensity": "comprehensive/coach_shadow_boxing_high_intensity.wav",
+    "perform_sprawl_to_brawl": "comprehensive/perform_sprawl_to_brawl.wav",
+    "ready_sprawl_to_brawl": "comprehensive/ready_sprawl_to_brawl.wav",
+    "transition_sprawl_to_brawl": "comprehensive/transition_sprawl_to_brawl.wav",
+    "explain_sprawl_to_brawl": "comprehensive/explain_sprawl_to_brawl.wav",
+    "coach_sprawl_to_brawl": "comprehensive/coach_sprawl_to_brawl.wav",
+    "perform_sprints": "comprehensive/perform_sprints.wav",
+    "ready_sprints": "comprehensive/ready_sprints.wav",
+    "transition_sprints": "comprehensive/transition_sprints.wav",
+    "explain_sprints": "comprehensive/explain_sprints.wav",
+    "coach_sprints": "comprehensive/coach_sprints.wav",
+    "perform_rowing_machine": "comprehensive/perform_rowing_machine.wav",
+    "ready_rowing_machine": "comprehensive/ready_rowing_machine.wav",
+    "transition_rowing_machine": "comprehensive/transition_rowing_machine.wav",
+    "explain_rowing_machine": "comprehensive/explain_rowing_machine.wav",
+    "coach_rowing_machine": "comprehensive/coach_rowing_machine.wav",
+    "perform_hanging_leg_raises": "comprehensive/perform_hanging_leg_raises.wav",
+    "ready_hanging_leg_raises": "comprehensive/ready_hanging_leg_raises.wav",
+    "transition_hanging_leg_raises": "comprehensive/transition_hanging_leg_raises.wav",
+    "explain_hanging_leg_raises": "comprehensive/explain_hanging_leg_raises.wav",
+    "coach_hanging_leg_raises": "comprehensive/coach_hanging_leg_raises.wav",
+    "perform_dragon_flags": "comprehensive/perform_dragon_flags.wav",
+    "ready_dragon_flags": "comprehensive/ready_dragon_flags.wav",
+    "transition_dragon_flags": "comprehensive/transition_dragon_flags.wav",
+    "explain_dragon_flags": "comprehensive/explain_dragon_flags.wav",
+    "coach_dragon_flags": "comprehensive/coach_dragon_flags.wav",
+    "perform_russian_twists": "comprehensive/perform_russian_twists.wav",
+    "ready_russian_twists": "comprehensive/ready_russian_twists.wav",
+    "transition_russian_twists": "comprehensive/transition_russian_twists.wav",
+    "explain_russian_twists": "comprehensive/explain_russian_twists.wav",
+    "coach_russian_twists": "comprehensive/coach_russian_twists.wav",
+    "warmup_push_rowing_machine___jump_rope": "comprehensive/warmup_push_rowing_machine___jump_rope.wav",
+    "explain_warmup_rowing_machine___jump_rope": "comprehensive/explain_warmup_rowing_machine___jump_rope.wav",
+    "transition_warmup_rowing_machine___jump_rope": "comprehensive/transition_warmup_rowing_machine___jump_rope.wav",
+    "warmup_push_shoulder_dislocates": "comprehensive/warmup_push_shoulder_dislocates.wav",
+    "explain_warmup_shoulder_dislocates": "comprehensive/explain_warmup_shoulder_dislocates.wav",
+    "transition_warmup_shoulder_dislocates": "comprehensive/transition_warmup_shoulder_dislocates.wav",
+    "warmup_push_wrist_rocks": "comprehensive/warmup_push_wrist_rocks.wav",
+    "explain_warmup_wrist_rocks": "comprehensive/explain_warmup_wrist_rocks.wav",
+    "transition_warmup_wrist_rocks": "comprehensive/transition_warmup_wrist_rocks.wav",
+    "warmup_push_explosive_jumps_claps": "comprehensive/warmup_push_explosive_jumps_claps.wav",
+    "explain_warmup_explosive_jumps_claps": "comprehensive/explain_warmup_explosive_jumps_claps.wav",
+    "transition_warmup_explosive_jumps_claps": "comprehensive/transition_warmup_explosive_jumps_claps.wav",
+    "warmup_pull_rowing_machine___jump_rope": "comprehensive/warmup_pull_rowing_machine___jump_rope.wav",
+    "warmup_pull_scapular_pull_ups": "comprehensive/warmup_pull_scapular_pull_ups.wav",
+    "explain_warmup_scapular_pull_ups": "comprehensive/explain_warmup_scapular_pull_ups.wav",
+    "transition_warmup_scapular_pull_ups": "comprehensive/transition_warmup_scapular_pull_ups.wav",
+    "warmup_pull_explosive_jumps_claps": "comprehensive/warmup_pull_explosive_jumps_claps.wav",
+    "warmup_legs_rowing_machine___jump_rope": "comprehensive/warmup_legs_rowing_machine___jump_rope.wav",
+    "warmup_legs_hip_90_90_switches": "comprehensive/warmup_legs_hip_90_90_switches.wav",
+    "explain_warmup_hip_90_90_switches": "comprehensive/explain_warmup_hip_90_90_switches.wav",
+    "transition_warmup_hip_90_90_switches": "comprehensive/transition_warmup_hip_90_90_switches.wav",
+    "warmup_legs_explosive_jumps_claps": "comprehensive/warmup_legs_explosive_jumps_claps.wav",
+    "warmup_core_and_cardio_rowing_machine___jump_rope": "comprehensive/warmup_core_and_cardio_rowing_machine___jump_rope.wav",
+    "warmup_core_and_cardio_explosive_jumps_claps": "comprehensive/warmup_core_and_cardio_explosive_jumps_claps.wav",
+    "cooldown_push_box_breathing": "comprehensive/cooldown_push_box_breathing.wav",
+    "explain_cooldown_box_breathing": "comprehensive/explain_cooldown_box_breathing.wav",
+    "transition_cooldown_box_breathing": "comprehensive/transition_cooldown_box_breathing.wav",
+    "cooldown_push_doorway/wall_pec_stretch": "comprehensive/cooldown_push_doorway/wall_pec_stretch.wav",
+    "explain_cooldown_doorway/wall_pec_stretch": "comprehensive/explain_cooldown_doorway/wall_pec_stretch.wav",
+    "transition_cooldown_doorway/wall_pec_stretch": "comprehensive/transition_cooldown_doorway/wall_pec_stretch.wav",
+    "cooldown_pull_box_breathing": "comprehensive/cooldown_pull_box_breathing.wav",
+    "cooldown_pull_lat_hang_/_child's_pose": "comprehensive/cooldown_pull_lat_hang_/_child's_pose.wav",
+    "explain_cooldown_lat_hang_/_child's_pose": "comprehensive/explain_cooldown_lat_hang_/_child's_pose.wav",
+    "transition_cooldown_lat_hang_/_child's_pose": "comprehensive/transition_cooldown_lat_hang_/_child's_pose.wav",
+    "cooldown_legs_box_breathing": "comprehensive/cooldown_legs_box_breathing.wav",
+    "cooldown_legs_pigeon_pose": "comprehensive/cooldown_legs_pigeon_pose.wav",
+    "explain_cooldown_pigeon_pose": "comprehensive/explain_cooldown_pigeon_pose.wav",
+    "transition_cooldown_pigeon_pose": "comprehensive/transition_cooldown_pigeon_pose.wav",
+    "cooldown_core_and_cardio_box_breathing": "comprehensive/cooldown_core_and_cardio_box_breathing.wav",
+    "focus_form": "comprehensive/focus_form.wav",
+    "control_movement": "comprehensive/control_movement.wav",
+    "full_range": "comprehensive/full_range.wav",
+    "breath_control": "comprehensive/breath_control.wav",
+    "mind_muscle": "comprehensive/mind_muscle.wav",
+    "progressive_overload": "comprehensive/progressive_overload.wav",
+    "listen_body": "comprehensive/listen_body.wav",
+    "modify_exercise": "comprehensive/modify_exercise.wav",
+    "rest_needed": "comprehensive/rest_needed.wav",
+    "form_first": "comprehensive/form_first.wav",
+    "push_limits": "comprehensive/push_limits.wav",
+    "strong_finish": "comprehensive/strong_finish.wav",
+    "consistent_effort": "comprehensive/consistent_effort.wav",
+    "embrace_discomfort": "comprehensive/embrace_discomfort.wav",
+    "trust_process": "comprehensive/trust_process.wav",
+    "champion_mindset": "comprehensive/champion_mindset.wav",
+    "tempo_control": "comprehensive/tempo_control.wav",
+    "core_stability": "comprehensive/core_stability.wav",
+    "joint_alignment": "comprehensive/joint_alignment.wav",
+    "muscle_contraction": "comprehensive/muscle_contraction.wav",
+    "symmetrical_loading": "comprehensive/symmetrical_loading.wav",
+    "recovery_active": "comprehensive/recovery_active.wav",
+    "hydration_reminder": "comprehensive/hydration_reminder.wav",
+    "mental_focus": "comprehensive/mental_focus.wav",
+    "present_moment": "comprehensive/present_moment.wav",
+    "progressive_tension": "comprehensive/progressive_tension.wav",
+    "neurological_firing": "comprehensive/neurological_firing.wav",
+    "biomechanical_efficiency": "comprehensive/biomechanical_efficiency.wav",
+    "kinetic_chain": "comprehensive/kinetic_chain.wav",
+    "session_flow": "comprehensive/session_flow.wav",
+    "energy_conservation": "comprehensive/energy_conservation.wav",
+    "recovery_strategy": "comprehensive/recovery_strategy.wav",
+    "session_complete": "comprehensive/session_complete.wav"
+  }
+}

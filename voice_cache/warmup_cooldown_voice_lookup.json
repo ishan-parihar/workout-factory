@@ -1,0 +1,294 @@
+{
+  "files": {
+    "warmup_perform_shadow_boxing": {
+      "path": "warmup_cooldown/warmup_perform_shadow_boxing.wav",
+      "message": "Perform Shadow Boxing.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_shadow_boxing": {
+      "path": "warmup_cooldown/warmup_explain_shadow_boxing.wav",
+      "message": "Shadow Boxing: General body temp raise.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_shadow_boxing": {
+      "path": "warmup_cooldown/warmup_transition_shadow_boxing.wav",
+      "message": "Transition to warmup: Shadow Boxing.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_shadow_boxing": {
+      "path": "warmup_cooldown/warmup_coach_shadow_boxing.wav",
+      "message": "Shadow Boxing. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_shoulder_dislocates": {
+      "path": "warmup_cooldown/warmup_perform_shoulder_dislocates.wav",
+      "message": "Perform Shoulder Dislocates.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_shoulder_dislocates": {
+      "path": "warmup_cooldown/warmup_explain_shoulder_dislocates.wav",
+      "message": "Shoulder Dislocates: Open shoulder girdle.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_shoulder_dislocates": {
+      "path": "warmup_cooldown/warmup_transition_shoulder_dislocates.wav",
+      "message": "Transition to warmup: Shoulder Dislocates.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_shoulder_dislocates": {
+      "path": "warmup_cooldown/warmup_coach_shoulder_dislocates.wav",
+      "message": "Shoulder Dislocates. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_wrist_rocks": {
+      "path": "warmup_cooldown/warmup_perform_wrist_rocks.wav",
+      "message": "Perform Wrist Rocks.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_wrist_rocks": {
+      "path": "warmup_cooldown/warmup_explain_wrist_rocks.wav",
+      "message": "Wrist Rocks: Prep wrists for loading.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_wrist_rocks": {
+      "path": "warmup_cooldown/warmup_transition_wrist_rocks.wav",
+      "message": "Transition to warmup: Wrist Rocks.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_wrist_rocks": {
+      "path": "warmup_cooldown/warmup_coach_wrist_rocks.wav",
+      "message": "Wrist Rocks. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_explosive_jumps_claps": {
+      "path": "warmup_cooldown/warmup_perform_explosive_jumps_claps.wav",
+      "message": "Perform Explosive Jumps/Claps.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_explosive_jumps_claps": {
+      "path": "warmup_cooldown/warmup_explain_explosive_jumps_claps.wav",
+      "message": "Explosive Jumps/Claps: Wake up the nervous system.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_explosive_jumps_claps": {
+      "path": "warmup_cooldown/warmup_transition_explosive_jumps_claps.wav",
+      "message": "Transition to warmup: Explosive Jumps/Claps.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_explosive_jumps_claps": {
+      "path": "warmup_cooldown/warmup_coach_explosive_jumps_claps.wav",
+      "message": "Explosive Jumps/Claps. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_rowing_machine___jump_rope": {
+      "path": "warmup_cooldown/warmup_perform_rowing_machine___jump_rope.wav",
+      "message": "Perform Rowing Machine / Jump Rope.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_rowing_machine___jump_rope": {
+      "path": "warmup_cooldown/warmup_explain_rowing_machine___jump_rope.wav",
+      "message": "Rowing Machine / Jump Rope: General body temp raise.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_rowing_machine___jump_rope": {
+      "path": "warmup_cooldown/warmup_transition_rowing_machine___jump_rope.wav",
+      "message": "Transition to warmup: Rowing Machine / Jump Rope.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_rowing_machine___jump_rope": {
+      "path": "warmup_cooldown/warmup_coach_rowing_machine___jump_rope.wav",
+      "message": "Rowing Machine / Jump Rope. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_floor_angels": {
+      "path": "warmup_cooldown/warmup_perform_floor_angels.wav",
+      "message": "Perform Floor Angels.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_floor_angels": {
+      "path": "warmup_cooldown/warmup_explain_floor_angels.wav",
+      "message": "Floor Angels: Scapular activation.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_floor_angels": {
+      "path": "warmup_cooldown/warmup_transition_floor_angels.wav",
+      "message": "Transition to warmup: Floor Angels.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_floor_angels": {
+      "path": "warmup_cooldown/warmup_coach_floor_angels.wav",
+      "message": "Floor Angels. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_scapular_pull_ups": {
+      "path": "warmup_cooldown/warmup_perform_scapular_pull_ups.wav",
+      "message": "Perform Scapular Pull-Ups.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_scapular_pull_ups": {
+      "path": "warmup_cooldown/warmup_explain_scapular_pull_ups.wav",
+      "message": "Scapular Pull-Ups: Prep for vertical pulling.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_scapular_pull_ups": {
+      "path": "warmup_cooldown/warmup_transition_scapular_pull_ups.wav",
+      "message": "Transition to warmup: Scapular Pull-Ups.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_scapular_pull_ups": {
+      "path": "warmup_cooldown/warmup_coach_scapular_pull_ups.wav",
+      "message": "Scapular Pull-Ups. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_hip_90_90_switches": {
+      "path": "warmup_cooldown/warmup_perform_hip_90_90_switches.wav",
+      "message": "Perform Hip 90/90 Switches.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_hip_90_90_switches": {
+      "path": "warmup_cooldown/warmup_explain_hip_90_90_switches.wav",
+      "message": "Hip 90/90 Switches: Hip internal/external rotation.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_hip_90_90_switches": {
+      "path": "warmup_cooldown/warmup_transition_hip_90_90_switches.wav",
+      "message": "Transition to warmup: Hip 90/90 Switches.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_hip_90_90_switches": {
+      "path": "warmup_cooldown/warmup_coach_hip_90_90_switches.wav",
+      "message": "Hip 90/90 Switches. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_perform_leg_swings": {
+      "path": "warmup_cooldown/warmup_perform_leg_swings.wav",
+      "message": "Perform Leg Swings.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_explain_leg_swings": {
+      "path": "warmup_cooldown/warmup_explain_leg_swings.wav",
+      "message": "Leg Swings: Dynamic hamstring stretch.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_transition_leg_swings": {
+      "path": "warmup_cooldown/warmup_transition_leg_swings.wav",
+      "message": "Transition to warmup: Leg Swings.",
+      "category": "warmup_cooldown"
+    },
+    "warmup_coach_leg_swings": {
+      "path": "warmup_cooldown/warmup_coach_leg_swings.wav",
+      "message": "Leg Swings. Focus on form over speed. Quality beats quantity.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_transition_box_breathing": {
+      "path": "warmup_cooldown/cooldown_transition_box_breathing.wav",
+      "message": "Transition to Box Breathing.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_explain_box_breathing": {
+      "path": "warmup_cooldown/cooldown_explain_box_breathing.wav",
+      "message": "Box Breathing: Switch to recovery mode.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_coach_box_breathing": {
+      "path": "warmup_cooldown/cooldown_coach_box_breathing.wav",
+      "message": "Box Breathing. Recovery is when the magic happens. Embrace it.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_transition_doorway_wall_pec_stretch": {
+      "path": "warmup_cooldown/cooldown_transition_doorway_wall_pec_stretch.wav",
+      "message": "Transition to Doorway/Wall Pec Stretch.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_explain_doorway_wall_pec_stretch": {
+      "path": "warmup_cooldown/cooldown_explain_doorway_wall_pec_stretch.wav",
+      "message": "Doorway/Wall Pec Stretch: Open chest.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_coach_doorway_wall_pec_stretch": {
+      "path": "warmup_cooldown/cooldown_coach_doorway_wall_pec_stretch.wav",
+      "message": "Doorway/Wall Pec Stretch. Recovery is when the magic happens. Embrace it.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_transition_lat_hang___child's_pose": {
+      "path": "warmup_cooldown/cooldown_transition_lat_hang___child's_pose.wav",
+      "message": "Transition to Lat Hang / Child's Pose.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_explain_lat_hang___child's_pose": {
+      "path": "warmup_cooldown/cooldown_explain_lat_hang___child's_pose.wav",
+      "message": "Lat Hang / Child's Pose: Decompress spine and lats.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_coach_lat_hang___child's_pose": {
+      "path": "warmup_cooldown/cooldown_coach_lat_hang___child's_pose.wav",
+      "message": "Lat Hang / Child's Pose. Recovery is when the magic happens. Embrace it.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_transition_pigeon_pose": {
+      "path": "warmup_cooldown/cooldown_transition_pigeon_pose.wav",
+      "message": "Transition to Pigeon Pose.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_explain_pigeon_pose": {
+      "path": "warmup_cooldown/cooldown_explain_pigeon_pose.wav",
+      "message": "Pigeon Pose: Deep glute stretch.",
+      "category": "warmup_cooldown"
+    },
+    "cooldown_coach_pigeon_pose": {
+      "path": "warmup_cooldown/cooldown_coach_pigeon_pose.wav",
+      "message": "Pigeon Pose. Recovery is when the magic happens. Embrace it.",
+      "category": "warmup_cooldown"
+    }
+  },
+  "patterns": {
+    "warmup_perform_shadow_boxing": "warmup_cooldown/warmup_perform_shadow_boxing.wav",
+    "warmup_explain_shadow_boxing": "warmup_cooldown/warmup_explain_shadow_boxing.wav",
+    "warmup_transition_shadow_boxing": "warmup_cooldown/warmup_transition_shadow_boxing.wav",
+    "warmup_coach_shadow_boxing": "warmup_cooldown/warmup_coach_shadow_boxing.wav",
+    "warmup_perform_shoulder_dislocates": "warmup_cooldown/warmup_perform_shoulder_dislocates.wav",
+    "warmup_explain_shoulder_dislocates": "warmup_cooldown/warmup_explain_shoulder_dislocates.wav",
+    "warmup_transition_shoulder_dislocates": "warmup_cooldown/warmup_transition_shoulder_dislocates.wav",
+    "warmup_coach_shoulder_dislocates": "warmup_cooldown/warmup_coach_shoulder_dislocates.wav",
+    "warmup_perform_wrist_rocks": "warmup_cooldown/warmup_perform_wrist_rocks.wav",
+    "warmup_explain_wrist_rocks": "warmup_cooldown/warmup_explain_wrist_rocks.wav",
+    "warmup_transition_wrist_rocks": "warmup_cooldown/warmup_transition_wrist_rocks.wav",
+    "warmup_coach_wrist_rocks": "warmup_cooldown/warmup_coach_wrist_rocks.wav",
+    "warmup_perform_explosive_jumps_claps": "warmup_cooldown/warmup_perform_explosive_jumps_claps.wav",
+    "warmup_explain_explosive_jumps_claps": "warmup_cooldown/warmup_explain_explosive_jumps_claps.wav",
+    "warmup_transition_explosive_jumps_claps": "warmup_cooldown/warmup_transition_explosive_jumps_claps.wav",
+    "warmup_coach_explosive_jumps_claps": "warmup_cooldown/warmup_coach_explosive_jumps_claps.wav",
+    "warmup_perform_rowing_machine___jump_rope": "warmup_cooldown/warmup_perform_rowing_machine___jump_rope.wav",
+    "warmup_explain_rowing_machine___jump_rope": "warmup_cooldown/warmup_explain_rowing_machine___jump_rope.wav",
+    "warmup_transition_rowing_machine___jump_rope": "warmup_cooldown/warmup_transition_rowing_machine___jump_rope.wav",
+    "warmup_coach_rowing_machine___jump_rope": "warmup_cooldown/warmup_coach_rowing_machine___jump_rope.wav",
+    "warmup_perform_floor_angels": "warmup_cooldown/warmup_perform_floor_angels.wav",
+    "warmup_explain_floor_angels": "warmup_cooldown/warmup_explain_floor_angels.wav",
+    "warmup_transition_floor_angels": "warmup_cooldown/warmup_transition_floor_angels.wav",
+    "warmup_coach_floor_angels": "warmup_cooldown/warmup_coach_floor_angels.wav",
+    "warmup_perform_scapular_pull_ups": "warmup_cooldown/warmup_perform_scapular_pull_ups.wav",
+    "warmup_explain_scapular_pull_ups": "warmup_cooldown/warmup_explain_scapular_pull_ups.wav",
+    "warmup_transition_scapular_pull_ups": "warmup_cooldown/warmup_transition_scapular_pull_ups.wav",
+    "warmup_coach_scapular_pull_ups": "warmup_cooldown/warmup_coach_scapular_pull_ups.wav",
+    "warmup_perform_hip_90_90_switches": "warmup_cooldown/warmup_perform_hip_90_90_switches.wav",
+    "warmup_explain_hip_90_90_switches": "warmup_cooldown/warmup_explain_hip_90_90_switches.wav",
+    "warmup_transition_hip_90_90_switches": "warmup_cooldown/warmup_transition_hip_90_90_switches.wav",
+    "warmup_coach_hip_90_90_switches": "warmup_cooldown/warmup_coach_hip_90_90_switches.wav",
+    "warmup_perform_leg_swings": "warmup_cooldown/warmup_perform_leg_swings.wav",
+    "warmup_explain_leg_swings": "warmup_cooldown/warmup_explain_leg_swings.wav",
+    "warmup_transition_leg_swings": "warmup_cooldown/warmup_transition_leg_swings.wav",
+    "warmup_coach_leg_swings": "warmup_cooldown/warmup_coach_leg_swings.wav",
+    "cooldown_transition_box_breathing": "warmup_cooldown/cooldown_transition_box_breathing.wav",
+    "cooldown_explain_box_breathing": "warmup_cooldown/cooldown_explain_box_breathing.wav",
+    "cooldown_coach_box_breathing": "warmup_cooldown/cooldown_coach_box_breathing.wav",
+    "cooldown_transition_doorway_wall_pec_stretch": "warmup_cooldown/cooldown_transition_doorway_wall_pec_stretch.wav",
+    "cooldown_explain_doorway_wall_pec_stretch": "warmup_cooldown/cooldown_explain_doorway_wall_pec_stretch.wav",
+    "cooldown_coach_doorway_wall_pec_stretch": "warmup_cooldown/cooldown_coach_doorway_wall_pec_stretch.wav",
+    "cooldown_transition_lat_hang___child's_pose": "warmup_cooldown/cooldown_transition_lat_hang___child's_pose.wav",
+    "cooldown_explain_lat_hang___child's_pose": "warmup_cooldown/cooldown_explain_lat_hang___child's_pose.wav",
+    "cooldown_coach_lat_hang___child's_pose": "warmup_cooldown/cooldown_coach_lat_hang___child's_pose.wav",
+    "cooldown_transition_pigeon_pose": "warmup_cooldown/cooldown_transition_pigeon_pose.wav",
+    "cooldown_explain_pigeon_pose": "warmup_cooldown/cooldown_explain_pigeon_pose.wav",
+    "cooldown_coach_pigeon_pose": "warmup_cooldown/cooldown_coach_pigeon_pose.wav"
+  }
+}

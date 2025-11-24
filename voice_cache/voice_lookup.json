@@ -1,0 +1,220 @@
+{
+  "voice": "am_adam",
+  "cache_version": "1.0-priority",
+  "description": "Priority voice cache for low-latency workout audio playback",
+  "files": {
+    "welcome": {
+      "path": "static/welcome.wav",
+      "size": 0
+    },
+    "phase1_ramp": {
+      "path": "static/phase1_ramp.wav",
+      "size": 0
+    },
+    "warmup_complete": {
+      "path": "static/warmup_complete.wav",
+      "size": 0
+    },
+    "workout_complete": {
+      "path": "static/workout_complete.wav",
+      "size": 0
+    },
+    "ten_seconds": {
+      "path": "static/ten_seconds.wav",
+      "size": 0
+    },
+    "rest": {
+      "path": "static/rest.wav",
+      "size": 0
+    },
+    "go": {
+      "path": "static/go.wav",
+      "size": 0
+    },
+    "workout_paused": {
+      "path": "static/workout_paused.wav",
+      "size": 0
+    },
+    "resuming": {
+      "path": "static/resuming.wav",
+      "size": 0
+    },
+    "round_complete": {
+      "path": "static/round_complete.wav",
+      "size": 0
+    },
+    "ready_next": {
+      "path": "static/ready_next.wav",
+      "size": 0
+    },
+    "transition": {
+      "path": "static/transition.wav",
+      "size": 0
+    },
+    "engaging_cns": {
+      "path": "static/engaging_cns.wav",
+      "size": 0
+    },
+    "neural_drive_active": {
+      "path": "static/neural_drive_active.wav",
+      "size": 0
+    },
+    "focus_extend_warmup": {
+      "path": "static/focus_extend_warmup.wav",
+      "size": 0
+    },
+    "welcome_temple": {
+      "path": "static/welcome_temple.wav",
+      "size": 342060
+    },
+    "session_terminated": {
+      "path": "static/session_terminated.wav",
+      "size": 158764
+    },
+    "transition_ready": {
+      "path": "static/transition_ready.wav",
+      "size": 146476
+    },
+    "focus_extend": {
+      "path": "static/focus_extend.wav",
+      "size": 114732
+    },
+    "focus_low_extend": {
+      "path": "static/focus_low_extend.wav",
+      "size": 119852
+    },
+    "push_limits": {
+      "path": "static/push_limits.wav",
+      "size": 60460
+    },
+    "execute_perfectly": {
+      "path": "static/execute_perfectly.wav",
+      "size": 97324
+    },
+    "breathe_control": {
+      "path": "static/breathe_control.wav",
+      "size": 84012
+    },
+    "strong_finish": {
+      "path": "static/strong_finish.wav",
+      "size": 82988
+    },
+    "form_check": {
+      "path": "static/form_check.wav",
+      "size": 77868
+    },
+    "pace_yourself": {
+      "path": "static/pace_yourself.wav",
+      "size": 101420
+    },
+    "listen_body": {
+      "path": "static/listen_body.wav",
+      "size": 112684
+    },
+    "warmup_started": {
+      "path": "static/warmup_started.wav",
+      "size": 84012
+    },
+    "ramp_phase": {
+      "path": "static/ramp_phase.wav",
+      "size": 121900
+    },
+    "work_phase": {
+      "path": "static/work_phase.wav",
+      "size": 138284
+    },
+    "recovery_active": {
+      "path": "static/recovery_active.wav",
+      "size": 105516
+    },
+    "cooldown_start": {
+      "path": "static/cooldown_start.wav",
+      "size": 111660
+    },
+    "session_complete": {
+      "path": "static/session_complete.wav",
+      "size": 94252
+    },
+    "three": {
+      "path": "static/three.wav",
+      "size": 31788
+    },
+    "two": {
+      "path": "static/two.wav",
+      "size": 27692
+    },
+    "one": {
+      "path": "static/one.wav",
+      "size": 26668
+    },
+    "go_command": {
+      "path": "static/go_command.wav",
+      "size": 30764
+    },
+    "final_ten": {
+      "path": "static/final_ten.wav",
+      "size": 68652
+    },
+    "reset_position": {
+      "path": "static/reset_position.wav",
+      "size": 78892
+    },
+    "modify_as_needed": {
+      "path": "static/modify_as_needed.wav",
+      "size": 98348
+    },
+    "pause_and_assess": {
+      "path": "static/pause_and_assess.wav",
+      "size": 73772
+    }
+  },
+  "patterns": {
+    "welcome": "static/welcome.wav",
+    "phase1": "static/phase1_ramp.wav",
+    "warmup_done": "static/warmup_complete.wav",
+    "workout_done": "static/workout_complete.wav",
+    "ten_seconds": "static/ten_seconds.wav",
+    "rest": "static/rest.wav",
+    "go": "static/go.wav",
+    "paused": "static/workout_paused.wav",
+    "resuming": "static/resuming.wav",
+    "round_done": "static/round_complete.wav",
+    "ready_next": "static/ready_next.wav",
+    "transition": "static/transition.wav",
+    "engaging_cns": "static/engaging_cns.wav",
+    "neural_active": "static/neural_drive_active.wav",
+    "focus_extend": "static/focus_extend_warmup.wav",
+    "welcome_temple": "static/welcome_temple.wav",
+    "phase1_ramp": "static/phase1_ramp.wav",
+    "warmup_complete": "static/warmup_complete.wav",
+    "workout_complete": "static/workout_complete.wav",
+    "session_terminated": "static/session_terminated.wav",
+    "workout_paused": "static/workout_paused.wav",
+    "neural_drive_active": "static/neural_drive_active.wav",
+    "focus_extend_warmup": "static/focus_extend_warmup.wav",
+    "round_complete": "static/round_complete.wav",
+    "transition_ready": "static/transition_ready.wav",
+    "focus_low_extend": "static/focus_low_extend.wav",
+    "push_limits": "static/push_limits.wav",
+    "execute_perfectly": "static/execute_perfectly.wav",
+    "breathe_control": "static/breathe_control.wav",
+    "strong_finish": "static/strong_finish.wav",
+    "form_check": "static/form_check.wav",
+    "pace_yourself": "static/pace_yourself.wav",
+    "listen_body": "static/listen_body.wav",
+    "warmup_started": "static/warmup_started.wav",
+    "ramp_phase": "static/ramp_phase.wav",
+    "work_phase": "static/work_phase.wav",
+    "recovery_active": "static/recovery_active.wav",
+    "cooldown_start": "static/cooldown_start.wav",
+    "session_complete": "static/session_complete.wav",
+    "three": "static/three.wav",
+    "two": "static/two.wav",
+    "one": "static/one.wav",
+    "go_command": "static/go_command.wav",
+    "final_ten": "static/final_ten.wav",
+    "reset_position": "static/reset_position.wav",
+    "modify_as_needed": "static/modify_as_needed.wav",
+    "pause_and_assess": "static/pause_and_assess.wav"
+  }
+}

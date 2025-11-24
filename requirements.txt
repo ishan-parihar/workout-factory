@@ -8,3 +8,5 @@ python-dotenv
 schedule
 requests
 python-telegram-bot
+kokoro-onnx
+soundfile
