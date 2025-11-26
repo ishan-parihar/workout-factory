@@ -41,6 +41,39 @@ class Database:
         # 2. Sync to Notion
         self._sync_to_notion(log_entry)
 
+    def get_last_incomplete_workout(self):
+        """
+        Get the most recent incomplete workout from history.
+        Returns None if no incomplete workouts exist.
+        """
+        history = self.get_history()
+        for entry in reversed(history):
+            if entry.get('status') == 'Incomplete':
+                return entry
+        return None
+    
+    def update_workout_status(self, workout_date, new_status, rpe=None):
+        """
+        Update the status of a specific workout in history.
+        Matches workout by date field.
+        """
+        history = self.get_history()
+        updated = False
+        
+        for entry in history:
+            if entry.get('date') == workout_date:
+                entry['status'] = new_status
+                if rpe is not None:
+                    entry['rpe'] = rpe
+                updated = True
+                break
+        
+        if updated:
+            with open(self.history_file, 'w') as f:
+                json.dump(history[-30:], f)
+        
+        return updated
+
     def _sync_to_notion(self, entry):
         if not Config.NOTION_JOURNAL_DB_ID: # Using Journal DB for now as generic log
              logger.warning("Notion DB ID not set for workouts.")

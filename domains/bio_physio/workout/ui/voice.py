@@ -8,12 +8,23 @@ import subprocess
 import json
 import hashlib
 from pathlib import Path
+from dataclasses import dataclass
+from typing import Union, Optional
 
-# Initialize Pygame Mixer (Suppress prompt in main.py, but init here if needed)
+# Initialize Pygame Mixer
 try:
     pygame.mixer.init()
 except Exception as e:
     print(f"Audio Init Error: {e}")
+
+@dataclass
+class SpeechItem:
+    text: str
+    priority: bool = False
+
+@dataclass
+class PauseItem:
+    duration: float
 
 class VoiceEngine:
     def __init__(self):
@@ -230,6 +241,7 @@ class VoiceEngine:
                                 expected_msg = f"transition to {exercise_name}."
                             elif msg_type == 'explain':
                                 # This is more complex as we need the "why" part
+                                # For now, just check if the exercise name appears
                                 pass
                             elif msg_type == 'coach':
                                 expected_msg = f"{exercise_name}. recovery is when the magic happens. embrace it."
@@ -273,26 +285,23 @@ class VoiceEngine:
         if input_text == cached_message:
             return True
         
-        # More precise matching for exercise names
+        # Strict matching for exercise names to avoid false positives
         if any(pattern in filename for pattern in ['perform_', 'ready_', 'transition_', 'explain_', 'coach_']):
             # Extract exercise name from filename
             parts = filename.split('_')
             if len(parts) > 1:
                 exercise_name_part = ' '.join(parts[1:]).replace('_', ' ')
                 
-                # Only match if exercise name appears in BOTH texts (more precise)
-                if exercise_name_part in input_text and exercise_name_part in cached_message:
-                    return True
+                # STRICT: Exercise name must be explicitly present in the input text
+                if exercise_name_part not in input_text:
+                    return False
                 
-                # Also check for exact phrase matches
-                if exercise_name_part.lower() in input_text.lower():
-                    # Verify it's not a partial match (avoid "shoulder" matching "shadow boxing")
-                    input_words = set(input_text.lower().split())
-                    exercise_words = set(exercise_name_part.lower().split())
-                    
-                    # Only match if most exercise words are in input
-                    if len(exercise_words) > 0 and len(exercise_words.intersection(input_words)) >= max(1, len(exercise_words) * 0.8):
-                        return True
+                # STRICT: If the input text is short, it must be a very close match
+                if len(input_text) < len(exercise_name_part) + 10:
+                     if exercise_name_part not in input_text:
+                         return False
+                
+                return True
         
         return False
 
@@ -307,7 +316,13 @@ class VoiceEngine:
         Adds text to the speech queue.
         Non-blocking - returns immediately.
         """
-        self.queue.put(text)
+        self.queue.put(SpeechItem(text=text, priority=priority))
+        
+    def pause(self, duration: float):
+        """
+        Adds a pause to the speech queue.
+        """
+        self.queue.put(PauseItem(duration=duration))
     
     def wait_for_queue(self, timeout=None):
         """
@@ -328,9 +343,24 @@ class VoiceEngine:
         """
         while self.is_running:
             try:
-                text = self.queue.get(timeout=1)
-                if text is None:
+                item = self.queue.get(timeout=1)
+                if item is None:
                     continue
+
+                if isinstance(item, PauseItem):
+                    time.sleep(item.duration)
+                    self.queue.task_done()
+                    continue
+                
+                if not isinstance(item, SpeechItem):
+                    # Fallback for legacy string items if any slip through
+                    if isinstance(item, str):
+                        item = SpeechItem(text=item)
+                    else:
+                        self.queue.task_done()
+                        continue
+
+                text = item.text
 
                 # Update Caption
                 if self.caption_callback:
@@ -345,7 +375,7 @@ class VoiceEngine:
 
                 if cached_path and os.path.exists(cached_path):
                     # Use cached audio for instant playback
-                    print(f"🎵 Using cached audio for: {text[:50]}...")
+                    # print(f"🎵 Using cached audio for: {text[:50]}...")
                     
                     # Copy cached file to runtime cache for compatibility
                     try:
@@ -365,6 +395,7 @@ class VoiceEngine:
                             self._generate_audio_edge(text, filepath)
                     except Exception as e:
                         print(f"TTS Generation Error: {e}")
+                        self.queue.task_done()
                         continue
 
                 # Play Audio (Sync)
@@ -396,7 +427,7 @@ class VoiceEngine:
             if result.returncode != 0:
                 raise Exception(f"Kokoro CLI failed: {result.stderr}")
                 
-            print(f"🎤 Generated audio with Kokoro TTS: {filepath}")
+            # print(f"🎤 Generated audio with Kokoro TTS: {filepath}")
                 
         except Exception as e:
             print(f"Kokoro TTS Error: {e}")

@@ -109,49 +109,66 @@ class Dashboard:
         )
 
     def update(self, focus, readiness, current_ex, next_ex, note, guide, time_left, total_time, status, is_paused=False):
-        # Header
-        pause_indicator = " | [bold yellow on red] ⏸ PAUSED [/]" if is_paused else ""
-        self.layout["header"].update(
-            Panel(
-                Align.center(f"[bold magenta]IRON TEMPLE[/] | Focus: [bold cyan]{focus}[/] | Readiness: [bold green]{readiness:.1f}[/] | Status: {status}{pause_indicator}"),
-                style="white on black",
-                expand=True
-            )
-        )
-
-        # Current Exercise
-        main_content = f"\n[bold yellow underline]CURRENT EXERCISE[/]\n\n[bold white scale=2]{current_ex}[/]\n\n[italic cyan]{note}[/]\n\n[dim white]{guide}[/]"
-        self.layout["current_ex"].update(
-            Panel(
-                Align.center(main_content, vertical="middle"),
-                title="ACTUATOR",
-                border_style="green",
-                expand=True
-            )
-        )
-
-        # Sidebar (Next Up)
-        sidebar_content = f"\n[bold underline]NEXT UP[/]\n\n[white]{next_ex}[/]"
-        self.layout["sidebar"].update(
-            Panel(
-                Align.center(sidebar_content),
-                title="QUEUE",
-                border_style="blue",
-                expand=True
-            )
-        )
-
-        # Footer (Progress + Caption)
-        # Update Progress Bar
-        self.progress.update(self.task_id, completed=(total_time - time_left), total=total_time, description=status)
+        # Only update if significant change occurred to reduce lag
+        current_update_key = f"{focus}|{current_ex}|{status}|{time_left}|{is_paused}"
         
-        # Recreate footer caption panel with updated text (simpler than trying to mutate)
-        footer_caption_panel = Panel(Text(f"Trainer: {self.caption_text}", style="italic grey70"), title="AUDIO FEED", border_style="white", expand=True)
+        if hasattr(self, '_last_update_key') and self._last_update_key == current_update_key:
+            return  # Skip redundant updates
+        
+        self._last_update_key = current_update_key
+        
+        # Header - Cache frequently changing elements
+        pause_indicator = " | [bold yellow on red] ⏸ PAUSED [/]" if is_paused else ""
+        if not hasattr(self, '_cached_header') or self._cached_header != f"{focus}|{readiness:.1f}|{status}{pause_indicator}":
+            self._cached_header = f"{focus}|{readiness:.1f}|{status}{pause_indicator}"
+            self.layout["header"].update(
+                Panel(
+                    Align.center(f"[bold magenta]IRON TEMPLE[/] | Focus: [bold cyan]{focus}[/] | Readiness: [bold green]{readiness:.1f}[/] | Status: {status}{pause_indicator}"),
+                    style="white on black",
+                    expand=True
+                )
+            )
+
+        # Current Exercise - Only update if exercise changed
+        if not hasattr(self, '_cached_exercise') or self._cached_exercise != current_ex:
+            self._cached_exercise = current_ex
+            main_content = f"\n[bold yellow underline]CURRENT EXERCISE[/]\n\n[bold white scale=2]{current_ex}[/]\n\n[italic cyan]{note}[/]\n\n[dim white]{guide}[/]"
+            self.layout["current_ex"].update(
+                Panel(
+                    Align.center(main_content, vertical="middle"),
+                    title="ACTUATOR",
+                    border_style="green",
+                    expand=True
+                )
+            )
+
+        # Sidebar (Next Up) - Only update if next exercise changed
+        if not hasattr(self, '_cached_next') or self._cached_next != next_ex:
+            self._cached_next = next_ex
+            sidebar_content = f"\n[bold underline]NEXT UP[/]\n\n[white]{next_ex}[/]"
+            self.layout["sidebar"].update(
+                Panel(
+                    Align.center(sidebar_content),
+                    title="QUEUE",
+                    border_style="blue",
+                    expand=True
+                )
+            )
+
+        # Footer (Progress + Caption) - Update more frequently for smooth progress
+        # Calculate completed time correctly
+        completed_time = total_time - time_left
+        self.progress.update(self.task_id, completed=completed_time, total=total_time, description=status)
+        
+        # Cache caption panel to avoid recreating
+        if not hasattr(self, '_cached_caption') or self._cached_caption != self.caption_text:
+            self._cached_caption = self.caption_text
+            self._cached_caption_panel = Panel(Text(f"Trainer: {self.caption_text}", style="italic grey70"), title="AUDIO FEED", border_style="white", expand=True)
         
         footer_content = Layout()
         footer_content.split_column(
             Layout(self.progress, size=2),
-            Layout(footer_caption_panel, size=3)
+            Layout(self._cached_caption_panel, size=3)
         )
         self.layout["footer"].update(footer_content)
 
