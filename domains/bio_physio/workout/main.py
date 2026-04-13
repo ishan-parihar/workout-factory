@@ -94,6 +94,7 @@ def pause_aware_sleep(keyboard_handler, voice, check_interval=0.1):
     while keyboard_handler.get_pause_state():
         if not was_paused:
             voice.speak("Workout paused")
+            voice.wait_for_queue(timeout=10)  # Wait for pause announcement to complete
             was_paused = True
             pause_start = time.time()
         time.sleep(check_interval)
@@ -101,6 +102,7 @@ def pause_aware_sleep(keyboard_handler, voice, check_interval=0.1):
     if was_paused:
         total_pause_time = time.time() - pause_start
         voice.speak("Resuming")
+        voice.wait_for_queue(timeout=10)  # Wait for resume announcement to complete
         
     time.sleep(check_interval)
     return total_pause_time
@@ -154,11 +156,13 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
             voice.pause(0.5)
             voice.speak(f"Focus: {plan['focus']}. Mode: {plan['intensity']}.")
             voice.pause(1.0)
+            voice.wait_for_queue(timeout=30)  # Wait for resume intro to complete
             
             # Determine what phase to resume from
             if saved_state.phase == "warmup":
                 voice.speak("Continuing warmup sequence.")
                 voice.pause(1.0)
+                voice.wait_for_queue(timeout=30)  # Wait for warmup continuation announcement
                 
                 # Resume warmup from interrupted exercise
                 for ex_idx in range(saved_state.exercise_idx, len(warmup)):
@@ -186,6 +190,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
                     
                     voice.speak(f"Perform {ex['name']}")
                     voice.pause(0.5)
+                    voice.wait_for_queue(timeout=30)  # Wait for warmup exercise announcement
                     
                     duration = 30
                     timer = WorkoutTimer(duration)
@@ -217,6 +222,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
                 
                 voice.speak("Warmup complete.")
                 voice.pause(0.5)
+                voice.wait_for_queue(timeout=30)  # Wait for warmup completion
                 
                 # After completing warmup, continue to work phase
                 saved_state.phase = "work"
@@ -226,11 +232,13 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
             if saved_state.phase == "work":
                 voice.speak("Continuing work phase.")
                 voice.pause(1.0)
+                voice.wait_for_queue(timeout=30)  # Wait for work phase continuation
                 
                 # Resume work from interrupted round and exercise
                 for r in range(saved_state.round_num, cfg['rounds'] + 1):
                     voice.speak(f"Round {r}")
                     voice.pause(0.5)
+                    voice.wait_for_queue(timeout=30)  # Wait for round announcement
                     
                     # Determine starting exercise index
                     start_ex_idx = saved_state.exercise_idx if r == saved_state.round_num else 0
@@ -275,6 +283,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
                         voice.speak("1")
                         voice.pause(0.2)
                         voice.speak("Go.")
+                        voice.wait_for_queue(timeout=30)  # Wait for countdown to complete before starting timer
                         
                         # Work Timer
                         duration = cfg['work']
@@ -305,6 +314,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
                         # Rest between exercises
                         if i < len(exercises) - 1:
                             voice.speak("Rest")
+                            voice.wait_for_queue(timeout=10)  # Wait for rest announcement
                             rest_dur = 15
                             timer = WorkoutTimer(rest_dur)
                             
@@ -334,6 +344,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
                     if r < cfg['rounds']:
                         voice.speak("Round complete")
                         voice.pause(0.5)
+                        voice.wait_for_queue(timeout=30)  # Wait for round complete announcement
                         
                         rest_dur = cfg['rest']
                         timer = WorkoutTimer(rest_dur)
@@ -362,6 +373,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
                 
                 voice.speak("Work phase complete.")
                 voice.pause(0.5)
+                voice.wait_for_queue(timeout=30)  # Wait for work phase completion
                 
                 # After work, continue to cooldown
                 saved_state.phase = "cooldown"
@@ -370,6 +382,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
             if saved_state.phase == "cooldown":
                 voice.speak("Beginning cooldown.")
                 voice.pause(1.0)
+                voice.wait_for_queue(timeout=30)  # Wait for cooldown intro
                 
                 # Resume cooldown from interrupted exercise
                 for ex_idx in range(saved_state.exercise_idx, len(cooldown)):
@@ -397,6 +410,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
                     
                     voice.speak(f"Transition to {ex['name']}")
                     voice.pause(0.5)
+                    voice.wait_for_queue(timeout=30)  # Wait for cooldown exercise announcement
                     
                     duration = 45
                     timer = WorkoutTimer(duration)
@@ -430,6 +444,7 @@ def run_system_with_resume(saved_state, hardware, db, voice, dashboard, keyboard
             voice.speak("Session terminated.")
             voice.pause(0.5)
             voice.speak("Well done.")
+            voice.wait_for_queue(timeout=30)  # Wait for final message to complete
             log_entry["status"] = "Complete"
             
             # Clear checkpoint on successful completion
@@ -585,6 +600,7 @@ def run_system():
             voice.pause(0.3)
             voice.speak(f"Mode: {plan['intensity']}.")
             voice.pause(1.0)
+            voice.wait_for_queue(timeout=30)  # Wait for intro to complete
 
             # --- PHASE 1: WARMUP (RAMP) ---
             voice.speak("Phase 1: RAMP Warmup.")
@@ -593,6 +609,7 @@ def run_system():
             voice.pause(0.5)
             voice.speak("Warmup sequence initiated.")
             voice.pause(1.0)
+            voice.wait_for_queue(timeout=30)  # Wait for warmup intro to complete
             
             # Reset pause state to ensure clean warmup start
             keyboard_handler.reset_pause()
@@ -625,6 +642,7 @@ def run_system():
                 voice.pause(0.5)
                 voice.speak("Focus on form over speed. Quality beats quantity.")
                 voice.pause(1.0)
+                voice.wait_for_queue(timeout=30)  # Wait for warmup exercise intro to complete
                 
                 # Fixed duration for warmup moves - use improved timer system
                 duration = 30
@@ -671,18 +689,21 @@ def run_system():
             voice.pause(0.5)
             voice.speak("Prepare for the work.")
             voice.pause(1.0)
+            voice.wait_for_queue(timeout=30)  # Wait for warmup completion announcements
 
             # --- PHASE 2: THE WORK ---
             voice.speak("Work phase begins.")
             voice.pause(0.3)
             voice.speak("Engage full intensity.")
             voice.pause(1.0)
+            voice.wait_for_queue(timeout=30)  # Wait for work phase intro to complete
             
             for r in range(1, cfg['rounds'] + 1):
                 voice.speak(f"Round {r}")
                 voice.pause(0.5)
                 voice.speak("Push your limits today.")
                 voice.pause(1.0)
+                voice.wait_for_queue(timeout=30)  # Wait for round intro to complete
                 
                 for i, ex in enumerate(exercises):
                     # Save checkpoint before starting this exercise
@@ -723,6 +744,7 @@ def run_system():
                     voice.speak("1")
                     voice.pause(0.2)
                     voice.speak("Go.")
+                    voice.wait_for_queue(timeout=30)  # Wait for countdown to complete before starting timer
                     
                     # Work Timer Loop - improved with centralized timing
                     duration = cfg['work']
@@ -782,6 +804,7 @@ def run_system():
                     # Rest Period - improved with centralized timing
                     if i < len(exercises) - 1:
                         voice.speak("Rest")
+                        voice.wait_for_queue(timeout=10)  # Wait for rest announcement
                         
                         rest_dur = 15
                         timer = WorkoutTimer(rest_dur)
@@ -817,6 +840,7 @@ def run_system():
                     voice.speak("Recovery phase.")
                     voice.pause(0.3)
                     voice.speak("Active rest mode.")
+                    voice.wait_for_queue(timeout=30)  # Wait for round complete announcements
                     
                     rest_dur = cfg['rest']
                     timer = WorkoutTimer(rest_dur)
@@ -850,6 +874,7 @@ def run_system():
             voice.pause(0.5)
             voice.speak("Beginning Decompression.")
             voice.pause(1.0)
+            voice.wait_for_queue(timeout=30)  # Wait for workout completion announcement
             
             for ex_idx, ex in enumerate(cooldown):
                 # Save checkpoint before starting this exercise
@@ -878,6 +903,7 @@ def run_system():
                 voice.pause(0.5)
                 voice.speak("Recovery is when the magic happens. Embrace it.")
                 voice.pause(1.0)
+                voice.wait_for_queue(timeout=30)  # Wait for cooldown exercise intro to complete
                 
                 duration = 45 # Longer for stretches
                 timer = WorkoutTimer(duration)
@@ -925,6 +951,7 @@ def run_system():
         voice.speak("Session terminated.")
         voice.pause(0.5)
         voice.speak("Well done.")
+        voice.wait_for_queue(timeout=30)  # Wait for final message to complete
         log_entry["status"] = "Complete"
         
         # Clear checkpoint on successful completion

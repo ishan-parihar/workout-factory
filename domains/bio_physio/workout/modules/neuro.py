@@ -37,7 +37,7 @@ class CNSPrimer:
         
         # Neuro-priming phase
         voice.speak("Engaging Central Nervous System.")
-        time.sleep(1.5)  # Let the message play
+        voice.wait_for_queue(timeout=30)  # Wait for announcement to complete
         
         # Brain game
         target = random.randint(10, 99)
@@ -60,12 +60,12 @@ class CNSPrimer:
         if ans == correct_answer and elapsed < 3:
             print(f"{' ' * 30}EXCELLENT. Reaction: {elapsed:.2f}s")
             voice.speak("Neural drive active.")
-            time.sleep(1.0)  # Let the message play
+            voice.wait_for_queue(timeout=30)  # Wait for announcement to complete
             return True
         else:
             print(f"{' ' * 30}Sub-optimal. Focus.")
             voice.speak("Focus is low. We will extend the warm-up.")
-            time.sleep(2.0)  # Let the message play
+            voice.wait_for_queue(timeout=30)  # Wait for announcement to complete
             return False
 
     def check_mindfulness(self, input_handler, bio_data):
