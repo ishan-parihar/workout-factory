@@ -184,3 +184,5 @@ Workout-Factory/
 ---
 
 *Original work by [ishan-parihar](https://github.com/ishan-parihar). Built as part of the Titan LifeOS architecture.*
+---
+Developed by [Ishan Parihar](https://github.com/ishan-parihar) — If you find this useful, [consider supporting](https://rzp.io/rzp/ishan-parihar)
