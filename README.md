@@ -1,5 +1,9 @@
 # Workout Factory
 
+> ⚠️ **DEPRECATED / INACTIVE** — archived for reference. The TTS / audio-generation
+> techniques live on in the `scorestrata-audio` crate and the `openscript` TTS pipeline.
+> No further development is planned here.
+
 > **AI-powered audio workout trainer with Kokoro TTS voice coaching.**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
